@@ -1,6 +1,6 @@
 {
   "source": "https://loteriasdominicanas.com",
-  "last_updated": "2026-11-29T03:29:52.876699Z",
+  "last_updated": "2026-11-29T04:27:39.437618Z",
   "draws": [
     {
       "provider": "Americanas",
@@ -84,11 +84,11 @@
       "provider": "Americanas",
       "game": "New Jersey",
       "edition": "Noche",
-      "date": "2026-11-27",
+      "date": "2026-11-28",
       "numbers": [
-        "89",
-        "03",
-        "59"
+        "08",
+        "98",
+        "34"
       ],
       "provider_id": "americanas",
       "game_id": "new-jersey",
@@ -99,14 +99,14 @@
       "provider": "Americanas",
       "game": "PowerBall",
       "edition": null,
-      "date": "2026-11-25",
+      "date": "2026-11-28",
       "numbers": [
-        "68",
-        "58",
-        "43",
-        "57",
-        "23",
-        "12"
+        "38",
+        "25",
+        "67",
+        "01",
+        "44",
+        "02"
       ],
       "provider_id": "americanas",
       "game_id": "powerball",
@@ -117,14 +117,14 @@
       "provider": "Americanas",
       "game": "PowerBall Double Play",
       "edition": null,
-      "date": "2026-11-25",
+      "date": "2026-11-28",
       "numbers": [
+        "16",
         "65",
-        "68",
-        "23",
-        "22",
+        "26",
+        "41",
         "54",
-        "23"
+        "14"
       ],
       "provider_id": "americanas",
       "game_id": "powerball-double-play",
@@ -441,13 +441,13 @@
       "provider": "Florida",
       "game": "Fantasy 5",
       "edition": "Noche",
-      "date": "2026-11-27",
+      "date": "2026-11-28",
       "numbers": [
-        "05",
-        "11",
         "34",
-        "28",
-        "25"
+        "03",
+        "33",
+        "25",
+        "20"
       ],
       "provider_id": "florida",
       "game_id": "fantasy-5",
@@ -458,14 +458,14 @@
       "provider": "Florida",
       "game": "Florida Lotto",
       "edition": null,
-      "date": "2026-11-25",
+      "date": "2026-11-28",
       "numbers": [
-        "24",
-        "14",
-        "31",
-        "41",
-        "18",
-        "11"
+        "23",
+        "52",
+        "01",
+        "49",
+        "47",
+        "46"
       ],
       "provider_id": "florida",
       "game_id": "florida-lotto",
@@ -476,14 +476,14 @@
       "provider": "Florida",
       "game": "Florida Lotto Double Play",
       "edition": null,
-      "date": "2026-11-25",
+      "date": "2026-11-28",
       "numbers": [
-        "03",
-        "30",
-        "24",
-        "28",
-        "08",
-        "12"
+        "12",
+        "05",
+        "46",
+        "48",
+        "07",
+        "20"
       ],
       "provider_id": "florida",
       "game_id": "florida-lotto-double-play",
@@ -1530,14 +1530,14 @@
       "provider": "New York",
       "game": "Millionaire For Life",
       "edition": null,
-      "date": "2026-11-27",
+      "date": "2026-11-28",
       "numbers": [
-        "11",
+        "16",
         "22",
-        "31",
+        "32",
         "34",
         "51",
-        "04"
+        "05"
       ],
       "provider_id": "new-york",
       "game_id": "millionaire-for-life",
@@ -1582,11 +1582,11 @@
       "provider": "New York",
       "game": "Numbers",
       "edition": "Noche",
-      "date": "2026-11-27",
+      "date": "2026-11-28",
       "numbers": [
-        "01",
-        "09",
-        "06"
+        "00",
+        "05",
+        "00"
       ],
       "provider_id": "new-york",
       "game_id": "numbers",
@@ -1614,13 +1614,13 @@
       "provider": "New York",
       "game": "Take 5",
       "edition": "Noche",
-      "date": "2026-11-27",
+      "date": "2026-11-28",
       "numbers": [
-        "04",
-        "10",
-        "11",
-        "08",
-        "38"
+        "22",
+        "01",
+        "30",
+        "35",
+        "14"
       ],
       "provider_id": "new-york",
       "game_id": "take-5",
@@ -1647,12 +1647,12 @@
       "provider": "New York",
       "game": "Win 4",
       "edition": "Noche",
-      "date": "2026-11-27",
+      "date": "2026-11-28",
       "numbers": [
-        "08",
-        "01",
         "03",
-        "07"
+        "09",
+        "03",
+        "00"
       ],
       "provider_id": "new-york",
       "game_id": "win-4",
