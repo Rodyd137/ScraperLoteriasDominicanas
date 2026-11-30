@@ -1,6 +1,6 @@
 {
   "source": "https://loteriasdominicanas.com",
-  "last_updated": "2026-11-30T04:58:07.631627Z",
+  "last_updated": "2026-11-30T14:54:44.311365Z",
   "draws": [
     {
       "provider": "Americanas",
@@ -150,11 +150,11 @@
       "provider": "Anguila",
       "game": "Anguila 10:00 AM",
       "edition": null,
-      "date": "2026-11-29",
+      "date": "2026-11-30",
       "numbers": [
-        "56",
-        "32",
-        "43"
+        "47",
+        "90",
+        "22"
       ],
       "provider_id": "anguila",
       "game_id": "anguila-10-00-am",
@@ -300,11 +300,11 @@
       "provider": "Anguila",
       "game": "Anguila 8:00  AM",
       "edition": null,
-      "date": "2026-11-29",
+      "date": "2026-11-30",
       "numbers": [
-        "19",
-        "31",
-        "23"
+        "46",
+        "52",
+        "81"
       ],
       "provider_id": "anguila",
       "game_id": "anguila-8-00-am",
@@ -330,11 +330,11 @@
       "provider": "Anguila",
       "game": "Anguila 9:00 AM",
       "edition": null,
-      "date": "2026-11-29",
+      "date": "2026-11-30",
       "numbers": [
-        "63",
-        "55",
-        "56"
+        "14",
+        "86",
+        "43"
       ],
       "provider_id": "anguila",
       "game_id": "anguila-9-00-am",
@@ -376,11 +376,11 @@
       "provider": "Anguila",
       "game": "La Cuarteta 10:00 AM",
       "edition": null,
-      "date": "2026-11-29",
+      "date": "2026-11-30",
       "numbers": [
-        "46",
-        "45",
-        "82",
+        "62",
+        "61",
+        "75",
         "70"
       ],
       "provider_id": "anguila",
@@ -719,11 +719,11 @@
       "provider": "Haiti Bolet",
       "game": "Haiti Bolet 9:30 AM",
       "edition": null,
-      "date": "2026-11-29",
+      "date": "2026-11-30",
       "numbers": [
-        "76",
-        "27",
-        "68"
+        "45",
+        "34",
+        "98"
       ],
       "provider_id": "haiti-bolet",
       "game_id": "haiti-bolet-9-30-am",
