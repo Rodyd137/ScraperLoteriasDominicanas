@@ -1,6 +1,6 @@
 {
   "source": "https://loteriasdominicanas.com",
-  "last_updated": "2026-12-01T04:25:35.861137Z",
+  "last_updated": "2026-12-01T05:20:33.046735Z",
   "draws": [
     {
       "provider": "Americanas",
@@ -21,11 +21,11 @@
       "provider": "Americanas",
       "game": "Georgia",
       "edition": "Noche",
-      "date": "2026-11-29",
+      "date": "2026-11-30",
       "numbers": [
-        "16",
-        "60",
-        "42"
+        "92",
+        "20",
+        "61"
       ],
       "provider_id": "americanas",
       "game_id": "georgia",
@@ -117,13 +117,13 @@
       "provider": "Americanas",
       "game": "PowerBall Double Play",
       "edition": null,
-      "date": "2026-11-28",
+      "date": "2026-11-30",
       "numbers": [
-        "16",
-        "65",
-        "26",
-        "41",
-        "54",
+        "63",
+        "08",
+        "57",
+        "66",
+        "35",
         "14"
       ],
       "provider_id": "americanas",
@@ -435,23 +435,6 @@
       "provider_id": "florida",
       "game_id": "fantasy",
       "logo_url": "https://cdn.kiskoo.com/2026/05/19/36_d7WwG2juCy-FcIg_mx.png",
-      "provider_logo_url": "https://cdn.kiskoo.com/2026/05/19/7DclzngvSNbkfsmkBOFyj.png"
-    },
-    {
-      "provider": "Florida",
-      "game": "Fantasy 5",
-      "edition": "Noche",
-      "date": "2026-12-01",
-      "numbers": [
-        "04",
-        "33",
-        "34",
-        "02",
-        "32"
-      ],
-      "provider_id": "florida",
-      "game_id": "fantasy-5",
-      "logo_url": "https://cdn.kiskoo.com/2026/05/19/CriBjqLUwMDdxCZSjANtl.png",
       "provider_logo_url": "https://cdn.kiskoo.com/2026/05/19/7DclzngvSNbkfsmkBOFyj.png"
     },
     {
