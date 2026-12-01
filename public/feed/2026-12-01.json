@@ -1,6 +1,6 @@
 {
   "source": "https://loteriasdominicanas.com",
-  "last_updated": "2026-12-01T03:37:50.189900Z",
+  "last_updated": "2026-12-01T04:25:35.861137Z",
   "draws": [
     {
       "provider": "Americanas",
@@ -84,11 +84,11 @@
       "provider": "Americanas",
       "game": "New Jersey",
       "edition": "Noche",
-      "date": "2026-11-29",
+      "date": "2026-11-30",
       "numbers": [
-        "03",
-        "22",
-        "01"
+        "37",
+        "58",
+        "47"
       ],
       "provider_id": "americanas",
       "game_id": "new-jersey",
@@ -99,14 +99,14 @@
       "provider": "Americanas",
       "game": "PowerBall",
       "edition": null,
-      "date": "2026-11-28",
+      "date": "2026-11-30",
       "numbers": [
-        "38",
-        "25",
-        "67",
+        "04",
+        "32",
+        "68",
         "01",
-        "44",
-        "02"
+        "51",
+        "23"
       ],
       "provider_id": "americanas",
       "game_id": "powerball",
@@ -441,13 +441,13 @@
       "provider": "Florida",
       "game": "Fantasy 5",
       "edition": "Noche",
-      "date": "2026-11-29",
+      "date": "2026-12-01",
       "numbers": [
-        "20",
-        "07",
+        "04",
+        "33",
+        "34",
         "02",
-        "12",
-        "24"
+        "32"
       ],
       "provider_id": "florida",
       "game_id": "fantasy-5",
@@ -1530,14 +1530,14 @@
       "provider": "New York",
       "game": "Millionaire For Life",
       "edition": null,
-      "date": "2026-11-29",
+      "date": "2026-11-30",
       "numbers": [
-        "06",
-        "13",
-        "14",
-        "42",
-        "43",
-        "02"
+        "08",
+        "16",
+        "46",
+        "47",
+        "54",
+        "01"
       ],
       "provider_id": "new-york",
       "game_id": "millionaire-for-life",
