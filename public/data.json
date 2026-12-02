@@ -1,6 +1,6 @@
 {
   "source": "https://loteriasdominicanas.com",
-  "last_updated": "2026-12-02T11:38:09.779671Z",
+  "last_updated": "2026-12-02T12:14:19.921515Z",
   "draws": [
     {
       "provider": "Americanas",
@@ -300,11 +300,11 @@
       "provider": "Anguila",
       "game": "Anguila 8:00  AM",
       "edition": null,
-      "date": "2026-12-01",
+      "date": "2026-12-02",
       "numbers": [
-        "46",
-        "41",
-        "12"
+        "56",
+        "11",
+        "82"
       ],
       "provider_id": "anguila",
       "game_id": "anguila-8-00-am",
