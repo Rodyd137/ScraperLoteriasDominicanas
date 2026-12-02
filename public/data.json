@@ -1,6 +1,6 @@
 {
   "source": "https://loteriasdominicanas.com",
-  "last_updated": "2026-12-02T12:47:37.721754Z",
+  "last_updated": "2026-12-02T14:59:17.490848Z",
   "draws": [
     {
       "provider": "Americanas",
@@ -150,11 +150,11 @@
       "provider": "Anguila",
       "game": "Anguila 10:00 AM",
       "edition": null,
-      "date": "2026-12-01",
+      "date": "2026-12-02",
       "numbers": [
-        "57",
-        "90",
-        "63"
+        "10",
+        "72",
+        "35"
       ],
       "provider_id": "anguila",
       "game_id": "anguila-10-00-am",
@@ -330,11 +330,11 @@
       "provider": "Anguila",
       "game": "Anguila 9:00 AM",
       "edition": null,
-      "date": "2026-12-01",
+      "date": "2026-12-02",
       "numbers": [
-        "47",
-        "87",
-        "11"
+        "15",
+        "72",
+        "69"
       ],
       "provider_id": "anguila",
       "game_id": "anguila-9-00-am",
@@ -376,12 +376,12 @@
       "provider": "Anguila",
       "game": "La Cuarteta 10:00 AM",
       "edition": null,
-      "date": "2026-12-01",
+      "date": "2026-12-02",
       "numbers": [
-        "94",
-        "79",
-        "17",
-        "06"
+        "46",
+        "18",
+        "46",
+        "48"
       ],
       "provider_id": "anguila",
       "game_id": "la-cuarteta-10-00-am",
@@ -719,11 +719,11 @@
       "provider": "Haiti Bolet",
       "game": "Haiti Bolet 9:30 AM",
       "edition": null,
-      "date": "2026-12-01",
+      "date": "2026-12-02",
       "numbers": [
-        "98",
-        "23",
-        "91"
+        "58",
+        "52",
+        "83"
       ],
       "provider_id": "haiti-bolet",
       "game_id": "haiti-bolet-9-30-am",
