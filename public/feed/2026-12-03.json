@@ -1,6 +1,6 @@
 {
   "source": "https://loteriasdominicanas.com",
-  "last_updated": "2026-12-03T15:41:40.330008Z",
+  "last_updated": "2026-12-03T16:17:46.638658Z",
   "draws": [
     {
       "provider": "Americanas",
@@ -195,11 +195,11 @@
       "provider": "Anguila",
       "game": "Anguila 12:00 PM",
       "edition": null,
-      "date": "2026-12-02",
+      "date": "2026-12-03",
       "numbers": [
-        "70",
-        "12",
-        "74"
+        "09",
+        "81",
+        "79"
       ],
       "provider_id": "anguila",
       "game_id": "anguila-12-00-pm",
@@ -888,9 +888,9 @@
       "provider": "La Primera",
       "game": "El Quinielón",
       "edition": "Día",
-      "date": "2026-12-02",
+      "date": "2026-12-03",
       "numbers": [
-        "58"
+        "54"
       ],
       "provider_id": "la-primera",
       "game_id": "el-quinielon",
@@ -932,11 +932,11 @@
       "provider": "La Primera",
       "game": "Quiniela",
       "edition": "Medio Día",
-      "date": "2026-12-02",
+      "date": "2026-12-03",
       "numbers": [
-        "34",
-        "74",
-        "49"
+        "77",
+        "31",
+        "01"
       ],
       "provider_id": "la-primera",
       "game_id": "quiniela",
@@ -1105,12 +1105,12 @@
       "provider": "LoteDom",
       "game": "Agarra 4",
       "edition": null,
-      "date": "2026-12-02",
+      "date": "2026-12-03",
       "numbers": [
-        "06",
-        "46",
-        "26",
-        "89"
+        "18",
+        "53",
+        "66",
+        "04"
       ],
       "provider_id": "lotedom",
       "game_id": "agarra-4",
@@ -1150,9 +1150,9 @@
       "provider": "LoteDom",
       "game": "El Quemaito Mayor",
       "edition": null,
-      "date": "2026-12-02",
+      "date": "2026-12-03",
       "numbers": [
-        "89"
+        "04"
       ],
       "provider_id": "lotedom",
       "game_id": "el-quemaito-mayor",
@@ -1178,11 +1178,11 @@
       "provider": "LoteDom",
       "game": "Quiniela",
       "edition": null,
-      "date": "2026-12-02",
+      "date": "2026-12-03",
       "numbers": [
-        "06",
-        "46",
-        "26"
+        "18",
+        "53",
+        "66"
       ],
       "provider_id": "lotedom",
       "game_id": "quiniela",
@@ -1193,10 +1193,10 @@
       "provider": "LoteDom",
       "game": "Súper Palé",
       "edition": null,
-      "date": "2026-12-02",
+      "date": "2026-12-03",
       "numbers": [
-        "06",
-        "89"
+        "18",
+        "04"
       ],
       "provider_id": "lotedom",
       "game_id": "super-pale",
