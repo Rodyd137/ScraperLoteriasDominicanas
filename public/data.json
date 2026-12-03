@@ -1,6 +1,6 @@
 {
   "source": "https://loteriasdominicanas.com",
-  "last_updated": "2026-12-03T16:17:46.638658Z",
+  "last_updated": "2026-12-03T16:58:22.386225Z",
   "draws": [
     {
       "provider": "Americanas",
@@ -659,11 +659,11 @@
       "provider": "Haiti Bolet",
       "game": "Haiti Bolet 11:30 AM",
       "edition": null,
-      "date": "2026-12-02",
+      "date": "2026-12-03",
       "numbers": [
-        "35",
-        "44",
-        "35"
+        "67",
+        "64",
+        "32"
       ],
       "provider_id": "haiti-bolet",
       "game_id": "haiti-bolet-11-30-am",
@@ -734,11 +734,11 @@
       "provider": "King Lottery",
       "game": "King Lottery",
       "edition": "Día",
-      "date": "2026-12-02",
+      "date": "2026-12-03",
       "numbers": [
-        "12",
-        "94",
-        "95"
+        "77",
+        "68",
+        "77"
       ],
       "provider_id": "king-lottery",
       "game_id": "king-lottery",
@@ -764,12 +764,12 @@
       "provider": "King Lottery",
       "game": "Loto Pool",
       "edition": "Día",
-      "date": "2026-12-02",
+      "date": "2026-12-03",
       "numbers": [
-        "58",
-        "77",
-        "10",
-        "76"
+        "93",
+        "55",
+        "78",
+        "99"
       ],
       "provider_id": "king-lottery",
       "game_id": "loto-pool",
@@ -796,11 +796,11 @@
       "provider": "King Lottery",
       "game": "Philipsburg",
       "edition": "Día",
-      "date": "2026-12-02",
+      "date": "2026-12-03",
       "numbers": [
-        "0649",
-        "0152",
-        "5520"
+        "2626",
+        "4752",
+        "0843"
       ],
       "provider_id": "king-lottery",
       "game_id": "philipsburg",
@@ -826,11 +826,11 @@
       "provider": "King Lottery",
       "game": "Pick 3",
       "edition": "Día",
-      "date": "2026-12-02",
+      "date": "2026-12-03",
       "numbers": [
-        "08",
-        "01",
-        "02"
+        "09",
+        "07",
+        "07"
       ],
       "provider_id": "king-lottery",
       "game_id": "pick-3",
@@ -856,12 +856,12 @@
       "provider": "King Lottery",
       "game": "Pick 4",
       "edition": "Día",
-      "date": "2026-12-02",
+      "date": "2026-12-03",
       "numbers": [
-        "09",
-        "04",
-        "09",
-        "05"
+        "06",
+        "08",
+        "07",
+        "07"
       ],
       "provider_id": "king-lottery",
       "game_id": "pick-4",
@@ -962,11 +962,11 @@
       "provider": "La Suerte Dominicana",
       "game": "La Suerte",
       "edition": "Día",
-      "date": "2026-12-02",
+      "date": "2026-12-03",
       "numbers": [
-        "41",
-        "87",
-        "24"
+        "53",
+        "79",
+        "00"
       ],
       "provider_id": "la-suerte-dominicana",
       "game_id": "la-suerte",
@@ -1517,7 +1517,7 @@
       "provider": "Lotería Real",
       "game": "Tu Fecha Real",
       "edition": null,
-      "date": "2026-12-02",
+      "date": "2026-12-03",
       "numbers": [
         "24"
       ],
