@@ -1,6 +1,6 @@
 {
   "source": "https://loteriasdominicanas.com",
-  "last_updated": "2026-12-07T02:59:31.005750Z",
+  "last_updated": "2026-12-07T04:00:17.831116Z",
   "draws": [
     {
       "provider": "Americanas",
@@ -84,11 +84,11 @@
       "provider": "Americanas",
       "game": "New Jersey",
       "edition": "Noche",
-      "date": "2026-12-05",
+      "date": "2026-12-06",
       "numbers": [
-        "19",
-        "77",
-        "18"
+        "70",
+        "18",
+        "47"
       ],
       "provider_id": "americanas",
       "game_id": "new-jersey",
@@ -1582,11 +1582,11 @@
       "provider": "New York",
       "game": "Numbers",
       "edition": "Noche",
-      "date": "2026-12-05",
+      "date": "2026-12-06",
       "numbers": [
-        "08",
-        "06",
-        "09"
+        "05",
+        "05",
+        "05"
       ],
       "provider_id": "new-york",
       "game_id": "numbers",
@@ -1614,13 +1614,13 @@
       "provider": "New York",
       "game": "Take 5",
       "edition": "Noche",
-      "date": "2026-12-05",
+      "date": "2026-12-06",
       "numbers": [
+        "19",
         "38",
-        "31",
-        "07",
-        "14",
-        "15"
+        "02",
+        "05",
+        "14"
       ],
       "provider_id": "new-york",
       "game_id": "take-5",
@@ -1647,11 +1647,11 @@
       "provider": "New York",
       "game": "Win 4",
       "edition": "Noche",
-      "date": "2026-12-05",
+      "date": "2026-12-06",
       "numbers": [
-        "05",
-        "01",
         "08",
+        "01",
+        "00",
         "04"
       ],
       "provider_id": "new-york",
