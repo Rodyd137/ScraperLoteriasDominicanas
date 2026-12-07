@@ -1,6 +1,6 @@
 {
   "source": "https://loteriasdominicanas.com",
-  "last_updated": "2026-12-07T05:01:47.921378Z",
+  "last_updated": "2026-12-07T14:42:08.359765Z",
   "draws": [
     {
       "provider": "Americanas",
@@ -150,11 +150,11 @@
       "provider": "Anguila",
       "game": "Anguila 10:00 AM",
       "edition": null,
-      "date": "2026-12-06",
+      "date": "2026-12-07",
       "numbers": [
-        "52",
-        "41",
-        "28"
+        "24",
+        "67",
+        "91"
       ],
       "provider_id": "anguila",
       "game_id": "anguila-10-00-am",
@@ -300,11 +300,11 @@
       "provider": "Anguila",
       "game": "Anguila 8:00  AM",
       "edition": null,
-      "date": "2026-12-06",
+      "date": "2026-12-07",
       "numbers": [
-        "56",
-        "60",
-        "81"
+        "00",
+        "99",
+        "96"
       ],
       "provider_id": "anguila",
       "game_id": "anguila-8-00-am",
@@ -330,11 +330,11 @@
       "provider": "Anguila",
       "game": "Anguila 9:00 AM",
       "edition": null,
-      "date": "2026-12-06",
+      "date": "2026-12-07",
       "numbers": [
-        "61",
-        "97",
-        "83"
+        "43",
+        "68",
+        "78"
       ],
       "provider_id": "anguila",
       "game_id": "anguila-9-00-am",
@@ -376,12 +376,12 @@
       "provider": "Anguila",
       "game": "La Cuarteta 10:00 AM",
       "edition": null,
-      "date": "2026-12-06",
+      "date": "2026-12-07",
       "numbers": [
-        "23",
-        "23",
-        "87",
-        "75"
+        "15",
+        "54",
+        "04",
+        "36"
       ],
       "provider_id": "anguila",
       "game_id": "la-cuarteta-10-00-am",
@@ -719,11 +719,11 @@
       "provider": "Haiti Bolet",
       "game": "Haiti Bolet 9:30 AM",
       "edition": null,
-      "date": "2026-12-06",
+      "date": "2026-12-07",
       "numbers": [
-        "66",
-        "34",
-        "24"
+        "47",
+        "55",
+        "54"
       ],
       "provider_id": "haiti-bolet",
       "game_id": "haiti-bolet-9-30-am",
