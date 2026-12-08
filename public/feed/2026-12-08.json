@@ -1,6 +1,6 @@
 {
   "source": "https://loteriasdominicanas.com",
-  "last_updated": "2026-12-08T02:49:35.923207Z",
+  "last_updated": "2026-12-08T03:20:04.109527Z",
   "draws": [
     {
       "provider": "Americanas",
@@ -527,10 +527,10 @@
       "provider": "Florida",
       "game": "Pick 2",
       "edition": "Noche",
-      "date": "2026-12-06",
+      "date": "2026-12-07",
       "numbers": [
-        "09",
-        "05",
+        "00",
+        "08",
         "08"
       ],
       "provider_id": "florida",
@@ -558,11 +558,11 @@
       "provider": "Florida",
       "game": "Pick 3",
       "edition": "Noche",
-      "date": "2026-12-06",
+      "date": "2026-12-07",
       "numbers": [
-        "00",
-        "00",
-        "08",
+        "07",
+        "04",
+        "01",
         "08"
       ],
       "provider_id": "florida",
@@ -591,12 +591,12 @@
       "provider": "Florida",
       "game": "Pick 4",
       "edition": "Noche",
-      "date": "2026-12-06",
+      "date": "2026-12-07",
       "numbers": [
-        "01",
-        "04",
+        "07",
         "06",
-        "02",
+        "07",
+        "06",
         "08"
       ],
       "provider_id": "florida",
@@ -626,13 +626,13 @@
       "provider": "Florida",
       "game": "Pick 5",
       "edition": "Noche",
-      "date": "2026-12-06",
+      "date": "2026-12-07",
       "numbers": [
-        "07",
-        "01",
+        "08",
+        "05",
+        "05",
         "09",
-        "09",
-        "06",
+        "00",
         "08"
       ],
       "provider_id": "florida",
