@@ -1,6 +1,6 @@
 {
   "source": "https://loteriasdominicanas.com",
-  "last_updated": "2026-12-08T08:56:10.851232Z",
+  "last_updated": "2026-12-08T15:11:02.601417Z",
   "draws": [
     {
       "provider": "Americanas",
@@ -150,11 +150,11 @@
       "provider": "Anguila",
       "game": "Anguila 10:00 AM",
       "edition": null,
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "numbers": [
-        "24",
-        "67",
-        "91"
+        "87",
+        "97",
+        "46"
       ],
       "provider_id": "anguila",
       "game_id": "anguila-10-00-am",
@@ -180,11 +180,11 @@
       "provider": "Anguila",
       "game": "Anguila 11:00 AM",
       "edition": null,
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "numbers": [
-        "36",
-        "48",
-        "00"
+        "97",
+        "92",
+        "64"
       ],
       "provider_id": "anguila",
       "game_id": "anguila-11-00-am",
@@ -300,11 +300,11 @@
       "provider": "Anguila",
       "game": "Anguila 8:00  AM",
       "edition": null,
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "numbers": [
-        "00",
-        "99",
-        "96"
+        "57",
+        "89",
+        "57"
       ],
       "provider_id": "anguila",
       "game_id": "anguila-8-00-am",
@@ -330,11 +330,11 @@
       "provider": "Anguila",
       "game": "Anguila 9:00 AM",
       "edition": null,
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "numbers": [
-        "43",
-        "68",
-        "78"
+        "67",
+        "87",
+        "38"
       ],
       "provider_id": "anguila",
       "game_id": "anguila-9-00-am",
@@ -376,12 +376,12 @@
       "provider": "Anguila",
       "game": "La Cuarteta 10:00 AM",
       "edition": null,
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "numbers": [
-        "15",
-        "54",
-        "04",
-        "36"
+        "87",
+        "22",
+        "23",
+        "83"
       ],
       "provider_id": "anguila",
       "game_id": "la-cuarteta-10-00-am",
@@ -719,11 +719,11 @@
       "provider": "Haiti Bolet",
       "game": "Haiti Bolet 9:30 AM",
       "edition": null,
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "numbers": [
-        "47",
-        "55",
-        "54"
+        "16",
+        "89",
+        "68"
       ],
       "provider_id": "haiti-bolet",
       "game_id": "haiti-bolet-9-30-am",
