@@ -1,6 +1,6 @@
 {
   "source": "https://loteriasdominicanas.com",
-  "last_updated": "2026-12-09T00:32:10.281371Z",
+  "last_updated": "2026-12-09T01:05:07.176377Z",
   "draws": [
     {
       "provider": "Americanas",
@@ -345,11 +345,11 @@
       "provider": "Anguila",
       "game": "Anguila 9:00 PM",
       "edition": null,
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "numbers": [
-        "60",
-        "32",
-        "31"
+        "69",
+        "58",
+        "87"
       ],
       "provider_id": "anguila",
       "game_id": "anguila-9-00-pm",
@@ -408,12 +408,12 @@
       "provider": "Anguila",
       "game": "La Cuarteta 9:00 PM",
       "edition": null,
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "numbers": [
-        "22",
-        "17",
-        "15",
-        "91"
+        "67",
+        "97",
+        "79",
+        "38"
       ],
       "provider_id": "anguila",
       "game_id": "la-cuarteta-9-00-pm",
@@ -1012,13 +1012,13 @@
       "provider": "Leidsa",
       "game": "Loto Pool",
       "edition": null,
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "numbers": [
-        "31",
-        "29",
-        "20",
-        "14",
-        "17"
+        "15",
+        "21",
+        "12",
+        "06",
+        "31"
       ],
       "provider_id": "leidsa",
       "game_id": "loto-pool",
@@ -1029,11 +1029,11 @@
       "provider": "Leidsa",
       "game": "Pega 3 Más",
       "edition": null,
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "numbers": [
+        "19",
         "07",
-        "39",
-        "30"
+        "37"
       ],
       "provider_id": "leidsa",
       "game_id": "pega-3-mas",
@@ -1044,11 +1044,11 @@
       "provider": "Leidsa",
       "game": "Quiniela",
       "edition": null,
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "numbers": [
-        "09",
-        "13",
-        "14"
+        "12",
+        "64",
+        "01"
       ],
       "provider_id": "leidsa",
       "game_id": "quiniela",
@@ -1059,28 +1059,28 @@
       "provider": "Leidsa",
       "game": "Super Kino TV",
       "edition": null,
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "numbers": [
-        "50",
-        "28",
-        "51",
         "29",
-        "12",
-        "38",
-        "70",
-        "22",
-        "81",
+        "63",
+        "14",
         "61",
-        "39",
-        "76",
-        "45",
-        "69",
-        "58",
-        "04",
-        "57",
-        "23",
+        "19",
+        "55",
+        "27",
         "30",
-        "37"
+        "06",
+        "10",
+        "81",
+        "58",
+        "68",
+        "52",
+        "08",
+        "25",
+        "72",
+        "74",
+        "79",
+        "42"
       ],
       "provider_id": "leidsa",
       "game_id": "super-kino-tv",
@@ -1091,10 +1091,10 @@
       "provider": "Leidsa",
       "game": "Súper Palé",
       "edition": null,
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "numbers": [
-        "09",
-        "88"
+        "12",
+        "30"
       ],
       "provider_id": "leidsa",
       "game_id": "super-pale",
@@ -1363,10 +1363,10 @@
       "provider": "Lotería Nacional",
       "game": "Lotería Nacional",
       "edition": null,
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "numbers": [
-        "88",
-        "52",
+        "30",
+        "55",
         "62"
       ],
       "provider_id": "loteria-nacional",
