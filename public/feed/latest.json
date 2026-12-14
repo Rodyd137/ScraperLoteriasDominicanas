@@ -1,16 +1,16 @@
 {
   "source": "https://loteriasdominicanas.com",
-  "last_updated": "2026-12-14T11:26:19.830102Z",
+  "last_updated": "2026-12-14T20:26:15.949832Z",
   "draws": [
     {
       "provider": "Americanas",
       "game": "Georgia",
       "edition": "Día",
-      "date": "2026-12-13",
+      "date": "2026-12-14",
       "numbers": [
-        "06",
-        "77",
-        "82"
+        "50",
+        "25",
+        "28"
       ],
       "provider_id": "americanas",
       "game_id": "georgia",
@@ -69,11 +69,11 @@
       "provider": "Americanas",
       "game": "New Jersey",
       "edition": "Día",
-      "date": "2026-12-13",
+      "date": "2026-12-14",
       "numbers": [
-        "33",
-        "02",
-        "45"
+        "38",
+        "21",
+        "05"
       ],
       "provider_id": "americanas",
       "game_id": "new-jersey",
@@ -135,11 +135,11 @@
       "provider": "Anguila",
       "game": "Anguila 1:00 PM",
       "edition": null,
-      "date": "2026-12-13",
+      "date": "2026-12-14",
       "numbers": [
-        "05",
-        "36",
-        "93"
+        "85",
+        "73",
+        "62"
       ],
       "provider_id": "anguila",
       "game_id": "anguila-1-00-pm",
@@ -150,11 +150,11 @@
       "provider": "Anguila",
       "game": "Anguila 10:00 AM",
       "edition": null,
-      "date": "2026-12-13",
+      "date": "2026-12-14",
       "numbers": [
-        "59",
-        "12",
-        "13"
+        "24",
+        "25",
+        "15"
       ],
       "provider_id": "anguila",
       "game_id": "anguila-10-00-am",
@@ -180,11 +180,11 @@
       "provider": "Anguila",
       "game": "Anguila 11:00 AM",
       "edition": null,
-      "date": "2026-12-13",
+      "date": "2026-12-14",
       "numbers": [
-        "10",
-        "81",
-        "84"
+        "09",
+        "70",
+        "89"
       ],
       "provider_id": "anguila",
       "game_id": "anguila-11-00-am",
@@ -195,11 +195,11 @@
       "provider": "Anguila",
       "game": "Anguila 12:00 PM",
       "edition": null,
-      "date": "2026-12-13",
+      "date": "2026-12-14",
       "numbers": [
-        "54",
-        "66",
-        "10"
+        "04",
+        "72",
+        "65"
       ],
       "provider_id": "anguila",
       "game_id": "anguila-12-00-pm",
@@ -210,11 +210,11 @@
       "provider": "Anguila",
       "game": "Anguila 2:00 PM",
       "edition": null,
-      "date": "2026-12-13",
+      "date": "2026-12-14",
       "numbers": [
-        "10",
-        "00",
-        "35"
+        "22",
+        "33",
+        "36"
       ],
       "provider_id": "anguila",
       "game_id": "anguila-2-00-pm",
@@ -225,11 +225,11 @@
       "provider": "Anguila",
       "game": "Anguila 3:00 PM",
       "edition": null,
-      "date": "2026-12-13",
+      "date": "2026-12-14",
       "numbers": [
-        "41",
-        "37",
-        "80"
+        "92",
+        "67",
+        "96"
       ],
       "provider_id": "anguila",
       "game_id": "anguila-3-00-pm",
@@ -240,11 +240,11 @@
       "provider": "Anguila",
       "game": "Anguila 4:00 PM",
       "edition": null,
-      "date": "2026-12-13",
+      "date": "2026-12-14",
       "numbers": [
-        "31",
-        "12",
-        "09"
+        "37",
+        "07",
+        "52"
       ],
       "provider_id": "anguila",
       "game_id": "anguila-4-00-pm",
@@ -300,11 +300,11 @@
       "provider": "Anguila",
       "game": "Anguila 8:00  AM",
       "edition": null,
-      "date": "2026-12-13",
+      "date": "2026-12-14",
       "numbers": [
-        "95",
-        "19",
-        "66"
+        "54",
+        "03",
+        "28"
       ],
       "provider_id": "anguila",
       "game_id": "anguila-8-00-am",
@@ -330,11 +330,11 @@
       "provider": "Anguila",
       "game": "Anguila 9:00 AM",
       "edition": null,
-      "date": "2026-12-13",
+      "date": "2026-12-14",
       "numbers": [
-        "50",
-        "25",
-        "12"
+        "09",
+        "34",
+        "99"
       ],
       "provider_id": "anguila",
       "game_id": "anguila-9-00-am",
@@ -360,12 +360,12 @@
       "provider": "Anguila",
       "game": "La Cuarteta 1:00 PM",
       "edition": null,
-      "date": "2026-12-13",
+      "date": "2026-12-14",
       "numbers": [
-        "02",
-        "85",
-        "40",
-        "67"
+        "60",
+        "46",
+        "25",
+        "44"
       ],
       "provider_id": "anguila",
       "game_id": "la-cuarteta-1-00-pm",
@@ -376,12 +376,12 @@
       "provider": "Anguila",
       "game": "La Cuarteta 10:00 AM",
       "edition": null,
-      "date": "2026-12-13",
+      "date": "2026-12-14",
       "numbers": [
-        "90",
-        "10",
-        "07",
-        "10"
+        "54",
+        "08",
+        "57",
+        "33"
       ],
       "provider_id": "anguila",
       "game_id": "la-cuarteta-10-00-am",
@@ -424,13 +424,13 @@
       "provider": "Florida",
       "game": "Fantasy",
       "edition": "Día",
-      "date": "2026-12-13",
+      "date": "2026-12-14",
       "numbers": [
-        "17",
-        "35",
-        "18",
-        "22",
-        "04"
+        "09",
+        "13",
+        "25",
+        "27",
+        "01"
       ],
       "provider_id": "florida",
       "game_id": "fantasy",
@@ -512,11 +512,11 @@
       "provider": "Florida",
       "game": "Pick 2",
       "edition": "Día",
-      "date": "2026-12-13",
+      "date": "2026-12-14",
       "numbers": [
-        "05",
-        "03",
-        "03"
+        "04",
+        "09",
+        "05"
       ],
       "provider_id": "florida",
       "game_id": "pick-2",
@@ -542,12 +542,12 @@
       "provider": "Florida",
       "game": "Pick 3",
       "edition": "Día",
-      "date": "2026-12-13",
+      "date": "2026-12-14",
       "numbers": [
-        "02",
         "04",
-        "04",
-        "03"
+        "08",
+        "09",
+        "05"
       ],
       "provider_id": "florida",
       "game_id": "pick-3",
@@ -574,13 +574,13 @@
       "provider": "Florida",
       "game": "Pick 4",
       "edition": "Día",
-      "date": "2026-12-13",
+      "date": "2026-12-14",
       "numbers": [
-        "04",
+        "00",
+        "00",
+        "07",
         "01",
-        "04",
-        "08",
-        "03"
+        "05"
       ],
       "provider_id": "florida",
       "game_id": "pick-4",
@@ -608,14 +608,14 @@
       "provider": "Florida",
       "game": "Pick 5",
       "edition": "Día",
-      "date": "2026-12-13",
+      "date": "2026-12-14",
       "numbers": [
-        "03",
-        "06",
+        "08",
+        "05",
+        "01",
         "04",
-        "09",
-        "00",
-        "03"
+        "05",
+        "05"
       ],
       "provider_id": "florida",
       "game_id": "pick-5",
@@ -644,11 +644,11 @@
       "provider": "Haiti Bolet",
       "game": "Haiti Bolet 10:30 AM",
       "edition": null,
-      "date": "2026-12-13",
+      "date": "2026-12-14",
       "numbers": [
-        "67",
-        "45",
-        "63"
+        "57",
+        "19",
+        "57"
       ],
       "provider_id": "haiti-bolet",
       "game_id": "haiti-bolet-10-30-am",
@@ -659,11 +659,11 @@
       "provider": "Haiti Bolet",
       "game": "Haiti Bolet 11:30 AM",
       "edition": null,
-      "date": "2026-12-13",
+      "date": "2026-12-14",
       "numbers": [
-        "70",
-        "26",
-        "51"
+        "35",
+        "42",
+        "84"
       ],
       "provider_id": "haiti-bolet",
       "game_id": "haiti-bolet-11-30-am",
@@ -719,11 +719,11 @@
       "provider": "Haiti Bolet",
       "game": "Haiti Bolet 9:30 AM",
       "edition": null,
-      "date": "2026-12-13",
+      "date": "2026-12-14",
       "numbers": [
-        "77",
-        "68",
-        "08"
+        "18",
+        "36",
+        "52"
       ],
       "provider_id": "haiti-bolet",
       "game_id": "haiti-bolet-9-30-am",
@@ -734,11 +734,11 @@
       "provider": "King Lottery",
       "game": "King Lottery",
       "edition": "Día",
-      "date": "2026-12-13",
+      "date": "2026-12-14",
       "numbers": [
+        "71",
         "52",
-        "79",
-        "68"
+        "12"
       ],
       "provider_id": "king-lottery",
       "game_id": "king-lottery",
@@ -764,12 +764,12 @@
       "provider": "King Lottery",
       "game": "Loto Pool",
       "edition": "Día",
-      "date": "2026-12-13",
+      "date": "2026-12-14",
       "numbers": [
-        "64",
-        "85",
-        "98",
-        "81"
+        "73",
+        "69",
+        "94",
+        "22"
       ],
       "provider_id": "king-lottery",
       "game_id": "loto-pool",
@@ -796,11 +796,11 @@
       "provider": "King Lottery",
       "game": "Philipsburg",
       "edition": "Día",
-      "date": "2026-12-13",
+      "date": "2026-12-14",
       "numbers": [
-        "6465",
-        "2639",
-        "6562"
+        "5682",
+        "7874",
+        "9019"
       ],
       "provider_id": "king-lottery",
       "game_id": "philipsburg",
@@ -826,11 +826,11 @@
       "provider": "King Lottery",
       "game": "Pick 3",
       "edition": "Día",
-      "date": "2026-12-13",
+      "date": "2026-12-14",
       "numbers": [
-        "03",
-        "05",
-        "02"
+        "06",
+        "07",
+        "01"
       ],
       "provider_id": "king-lottery",
       "game_id": "pick-3",
@@ -856,12 +856,12 @@
       "provider": "King Lottery",
       "game": "Pick 4",
       "edition": "Día",
-      "date": "2026-12-13",
+      "date": "2026-12-14",
       "numbers": [
-        "07",
-        "09",
-        "06",
-        "08"
+        "05",
+        "02",
+        "01",
+        "02"
       ],
       "provider_id": "king-lottery",
       "game_id": "pick-4",
@@ -888,9 +888,9 @@
       "provider": "La Primera",
       "game": "El Quinielón",
       "edition": "Día",
-      "date": "2026-12-13",
+      "date": "2026-12-14",
       "numbers": [
-        "20"
+        "80"
       ],
       "provider_id": "la-primera",
       "game_id": "el-quinielon",
@@ -932,11 +932,11 @@
       "provider": "La Primera",
       "game": "Quiniela",
       "edition": "Medio Día",
-      "date": "2026-12-13",
+      "date": "2026-12-14",
       "numbers": [
-        "90",
-        "55",
-        "13"
+        "71",
+        "74",
+        "04"
       ],
       "provider_id": "la-primera",
       "game_id": "quiniela",
@@ -962,11 +962,11 @@
       "provider": "La Suerte Dominicana",
       "game": "La Suerte",
       "edition": "Día",
-      "date": "2026-12-13",
+      "date": "2026-12-14",
       "numbers": [
-        "69",
-        "62",
-        "97"
+        "30",
+        "36",
+        "56"
       ],
       "provider_id": "la-suerte-dominicana",
       "game_id": "la-suerte",
@@ -1105,12 +1105,12 @@
       "provider": "LoteDom",
       "game": "Agarra 4",
       "edition": null,
-      "date": "2026-12-13",
+      "date": "2026-12-14",
       "numbers": [
-        "97",
+        "16",
         "49",
-        "28",
-        "62"
+        "77",
+        "61"
       ],
       "provider_id": "lotedom",
       "game_id": "agarra-4",
@@ -1150,9 +1150,9 @@
       "provider": "LoteDom",
       "game": "El Quemaito Mayor",
       "edition": null,
-      "date": "2026-12-13",
+      "date": "2026-12-14",
       "numbers": [
-        "62"
+        "61"
       ],
       "provider_id": "lotedom",
       "game_id": "el-quemaito-mayor",
@@ -1178,11 +1178,11 @@
       "provider": "LoteDom",
       "game": "Quiniela",
       "edition": null,
-      "date": "2026-12-13",
+      "date": "2026-12-14",
       "numbers": [
-        "97",
+        "16",
         "49",
-        "28"
+        "77"
       ],
       "provider_id": "lotedom",
       "game_id": "quiniela",
@@ -1193,10 +1193,10 @@
       "provider": "LoteDom",
       "game": "Súper Palé",
       "edition": null,
-      "date": "2026-12-13",
+      "date": "2026-12-14",
       "numbers": [
-        "97",
-        "62"
+        "16",
+        "61"
       ],
       "provider_id": "lotedom",
       "game_id": "super-pale",
@@ -1271,11 +1271,11 @@
       "provider": "Loteka",
       "game": "Quiniela",
       "edition": "Día",
-      "date": "2026-12-13",
+      "date": "2026-12-14",
       "numbers": [
-        "03",
-        "77",
-        "59"
+        "48",
+        "91",
+        "23"
       ],
       "provider_id": "loteka",
       "game_id": "quiniela",
@@ -1331,11 +1331,11 @@
       "provider": "Lotería Nacional",
       "game": "Gana Más",
       "edition": null,
-      "date": "2026-12-13",
+      "date": "2026-12-14",
       "numbers": [
-        "51",
-        "74",
-        "18"
+        "58",
+        "63",
+        "20"
       ],
       "provider_id": "loteria-nacional",
       "game_id": "gana-mas",
@@ -1346,13 +1346,13 @@
       "provider": "Lotería Nacional",
       "game": "Juega + Pega +",
       "edition": null,
-      "date": "2026-12-13",
+      "date": "2026-12-14",
       "numbers": [
-        "13",
-        "23",
-        "07",
+        "08",
+        "18",
+        "25",
         "14",
-        "17"
+        "21"
       ],
       "provider_id": "loteria-nacional",
       "game_id": "juega-pega",
@@ -1410,12 +1410,12 @@
       "provider": "Lotería Real",
       "game": "Loto Pool",
       "edition": null,
-      "date": "2026-12-13",
+      "date": "2026-12-14",
       "numbers": [
-        "64",
-        "99",
-        "83",
-        "72"
+        "61",
+        "92",
+        "28",
+        "99"
       ],
       "provider_id": "loteria-real",
       "game_id": "loto-pool",
@@ -1460,11 +1460,11 @@
       "provider": "Lotería Real",
       "game": "Nueva Yol Real",
       "edition": null,
-      "date": "2026-12-13",
+      "date": "2026-12-14",
       "numbers": [
-        "07",
-        "77",
-        "97"
+        "60",
+        "49",
+        "86"
       ],
       "provider_id": "loteria-real",
       "game_id": "nueva-yol-real",
@@ -1475,11 +1475,11 @@
       "provider": "Lotería Real",
       "game": "Quiniela",
       "edition": null,
-      "date": "2026-12-13",
+      "date": "2026-12-14",
       "numbers": [
-        "64",
-        "16",
-        "93"
+        "08",
+        "75",
+        "19"
       ],
       "provider_id": "loteria-real",
       "game_id": "quiniela",
@@ -1503,10 +1503,10 @@
       "provider": "Lotería Real",
       "game": "Súper Palé",
       "edition": null,
-      "date": "2026-12-13",
+      "date": "2026-12-14",
       "numbers": [
-        "64",
-        "51"
+        "08",
+        "58"
       ],
       "provider_id": "loteria-real",
       "game_id": "super-pale",
@@ -1517,9 +1517,9 @@
       "provider": "Lotería Real",
       "game": "Tu Fecha Real",
       "edition": null,
-      "date": "2026-12-13",
+      "date": "2026-12-14",
       "numbers": [
-        "14"
+        "26"
       ],
       "provider_id": "loteria-real",
       "game_id": "tu-fecha-real",
@@ -1567,11 +1567,11 @@
       "provider": "New York",
       "game": "Numbers",
       "edition": "Día",
-      "date": "2026-12-13",
+      "date": "2026-12-14",
       "numbers": [
-        "02",
-        "06",
-        "04"
+        "08",
+        "09",
+        "00"
       ],
       "provider_id": "new-york",
       "game_id": "numbers",
@@ -1597,13 +1597,13 @@
       "provider": "New York",
       "game": "Take 5",
       "edition": "Día",
-      "date": "2026-12-13",
+      "date": "2026-12-14",
       "numbers": [
-        "10",
-        "36",
-        "06",
-        "35",
-        "21"
+        "23",
+        "03",
+        "28",
+        "16",
+        "02"
       ],
       "provider_id": "new-york",
       "game_id": "take-5",
@@ -1631,12 +1631,12 @@
       "provider": "New York",
       "game": "Win 4",
       "edition": "Día",
-      "date": "2026-12-13",
+      "date": "2026-12-14",
       "numbers": [
-        "03",
-        "07",
-        "04",
-        "04"
+        "09",
+        "01",
+        "01",
+        "02"
       ],
       "provider_id": "new-york",
       "game_id": "win-4",
