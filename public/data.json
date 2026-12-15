@@ -1,6 +1,6 @@
 {
   "source": "https://loteriasdominicanas.com",
-  "last_updated": "2026-12-15T13:46:51.030765Z",
+  "last_updated": "2026-12-15T16:24:51.703144Z",
   "draws": [
     {
       "provider": "Americanas",
@@ -150,11 +150,11 @@
       "provider": "Anguila",
       "game": "Anguila 10:00 AM",
       "edition": null,
-      "date": "2026-12-14",
+      "date": "2026-12-15",
       "numbers": [
-        "24",
-        "25",
-        "15"
+        "27",
+        "03",
+        "32"
       ],
       "provider_id": "anguila",
       "game_id": "anguila-10-00-am",
@@ -180,11 +180,11 @@
       "provider": "Anguila",
       "game": "Anguila 11:00 AM",
       "edition": null,
-      "date": "2026-12-14",
+      "date": "2026-12-15",
       "numbers": [
-        "09",
-        "70",
-        "89"
+        "23",
+        "33",
+        "05"
       ],
       "provider_id": "anguila",
       "game_id": "anguila-11-00-am",
@@ -195,11 +195,11 @@
       "provider": "Anguila",
       "game": "Anguila 12:00 PM",
       "edition": null,
-      "date": "2026-12-14",
+      "date": "2026-12-15",
       "numbers": [
-        "04",
-        "72",
-        "65"
+        "45",
+        "17",
+        "96"
       ],
       "provider_id": "anguila",
       "game_id": "anguila-12-00-pm",
@@ -376,12 +376,12 @@
       "provider": "Anguila",
       "game": "La Cuarteta 10:00 AM",
       "edition": null,
-      "date": "2026-12-14",
+      "date": "2026-12-15",
       "numbers": [
-        "54",
-        "08",
+        "59",
+        "03",
         "57",
-        "33"
+        "29"
       ],
       "provider_id": "anguila",
       "game_id": "la-cuarteta-10-00-am",
@@ -644,11 +644,11 @@
       "provider": "Haiti Bolet",
       "game": "Haiti Bolet 10:30 AM",
       "edition": null,
-      "date": "2026-12-14",
+      "date": "2026-12-15",
       "numbers": [
-        "57",
-        "19",
-        "57"
+        "76",
+        "87",
+        "33"
       ],
       "provider_id": "haiti-bolet",
       "game_id": "haiti-bolet-10-30-am",
@@ -719,11 +719,11 @@
       "provider": "Haiti Bolet",
       "game": "Haiti Bolet 9:30 AM",
       "edition": null,
-      "date": "2026-12-14",
+      "date": "2026-12-15",
       "numbers": [
-        "18",
-        "36",
-        "52"
+        "14",
+        "41",
+        "69"
       ],
       "provider_id": "haiti-bolet",
       "game_id": "haiti-bolet-9-30-am",
@@ -888,9 +888,9 @@
       "provider": "La Primera",
       "game": "El Quinielón",
       "edition": "Día",
-      "date": "2026-12-14",
+      "date": "2026-12-15",
       "numbers": [
-        "80"
+        "70"
       ],
       "provider_id": "la-primera",
       "game_id": "el-quinielon",
@@ -932,11 +932,11 @@
       "provider": "La Primera",
       "game": "Quiniela",
       "edition": "Medio Día",
-      "date": "2026-12-14",
+      "date": "2026-12-15",
       "numbers": [
-        "71",
-        "74",
-        "04"
+        "12",
+        "88",
+        "13"
       ],
       "provider_id": "la-primera",
       "game_id": "quiniela",
@@ -1105,12 +1105,12 @@
       "provider": "LoteDom",
       "game": "Agarra 4",
       "edition": null,
-      "date": "2026-12-14",
+      "date": "2026-12-15",
       "numbers": [
-        "16",
-        "49",
-        "77",
-        "61"
+        "89",
+        "84",
+        "46",
+        "64"
       ],
       "provider_id": "lotedom",
       "game_id": "agarra-4",
@@ -1150,9 +1150,9 @@
       "provider": "LoteDom",
       "game": "El Quemaito Mayor",
       "edition": null,
-      "date": "2026-12-14",
+      "date": "2026-12-15",
       "numbers": [
-        "61"
+        "64"
       ],
       "provider_id": "lotedom",
       "game_id": "el-quemaito-mayor",
@@ -1178,11 +1178,11 @@
       "provider": "LoteDom",
       "game": "Quiniela",
       "edition": null,
-      "date": "2026-12-14",
+      "date": "2026-12-15",
       "numbers": [
-        "16",
-        "49",
-        "77"
+        "89",
+        "84",
+        "46"
       ],
       "provider_id": "lotedom",
       "game_id": "quiniela",
@@ -1193,10 +1193,10 @@
       "provider": "LoteDom",
       "game": "Súper Palé",
       "edition": null,
-      "date": "2026-12-14",
+      "date": "2026-12-15",
       "numbers": [
-        "16",
-        "61"
+        "89",
+        "64"
       ],
       "provider_id": "lotedom",
       "game_id": "super-pale",
