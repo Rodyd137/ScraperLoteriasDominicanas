@@ -1,16 +1,16 @@
 {
   "source": "https://loteriasdominicanas.com",
-  "last_updated": "2026-12-17T17:04:11.058408Z",
+  "last_updated": "2026-12-17T18:14:00.247044Z",
   "draws": [
     {
       "provider": "Americanas",
       "game": "Georgia",
       "edition": "Día",
-      "date": "2026-12-16",
+      "date": "2026-12-17",
       "numbers": [
-        "56",
         "75",
-        "03"
+        "61",
+        "34"
       ],
       "provider_id": "americanas",
       "game_id": "georgia",
@@ -69,11 +69,11 @@
       "provider": "Americanas",
       "game": "New Jersey",
       "edition": "Día",
-      "date": "2026-12-16",
+      "date": "2026-12-17",
       "numbers": [
-        "48",
-        "70",
-        "53"
+        "57",
+        "68",
+        "69"
       ],
       "provider_id": "americanas",
       "game_id": "new-jersey",
@@ -210,10 +210,10 @@
       "provider": "Anguila",
       "game": "Anguila 2:00 PM",
       "edition": null,
-      "date": "2026-12-16",
+      "date": "2026-12-17",
       "numbers": [
-        "24",
-        "06",
+        "54",
+        "98",
         "67"
       ],
       "provider_id": "anguila",
@@ -364,7 +364,8 @@
       "numbers": [
         "93",
         "76",
-        "84"
+        "84",
+        "65"
       ],
       "provider_id": "anguila",
       "game_id": "la-cuarteta-1-00-pm",
@@ -423,13 +424,13 @@
       "provider": "Florida",
       "game": "Fantasy",
       "edition": "Día",
-      "date": "2026-12-16",
+      "date": "2026-12-17",
       "numbers": [
-        "06",
-        "18",
-        "21",
-        "15",
-        "19"
+        "22",
+        "09",
+        "23",
+        "32",
+        "12"
       ],
       "provider_id": "florida",
       "game_id": "fantasy",
@@ -1270,11 +1271,11 @@
       "provider": "Loteka",
       "game": "Quiniela",
       "edition": "Día",
-      "date": "2026-12-16",
+      "date": "2026-12-17",
       "numbers": [
-        "93",
-        "18",
-        "58"
+        "58",
+        "54",
+        "09"
       ],
       "provider_id": "loteka",
       "game_id": "quiniela",
