@@ -1,6 +1,6 @@
 {
   "source": "https://loteriasdominicanas.com",
-  "last_updated": "2026-12-18T19:24:23.885282Z",
+  "last_updated": "2026-12-18T21:46:54.654683Z",
   "draws": [
     {
       "provider": "Americanas",
@@ -240,11 +240,11 @@
       "provider": "Anguila",
       "game": "Anguila 4:00 PM",
       "edition": null,
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "numbers": [
-        "20",
-        "99",
-        "06"
+        "18",
+        "88",
+        "53"
       ],
       "provider_id": "anguila",
       "game_id": "anguila-4-00-pm",
@@ -255,11 +255,11 @@
       "provider": "Anguila",
       "game": "Anguila 5:00 PM",
       "edition": null,
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "numbers": [
-        "12",
-        "17",
-        "41"
+        "44",
+        "22",
+        "73"
       ],
       "provider_id": "anguila",
       "game_id": "anguila-5-00-pm",
@@ -1552,11 +1552,11 @@
       "provider": "New York",
       "game": "Numbers",
       "edition": "Día",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "numbers": [
-        "03",
         "01",
-        "03"
+        "04",
+        "04"
       ],
       "provider_id": "new-york",
       "game_id": "numbers",
@@ -1582,13 +1582,13 @@
       "provider": "New York",
       "game": "Take 5",
       "edition": "Día",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "numbers": [
-        "02",
-        "37",
-        "05",
-        "28",
-        "26"
+        "16",
+        "14",
+        "23",
+        "35",
+        "07"
       ],
       "provider_id": "new-york",
       "game_id": "take-5",
@@ -1616,12 +1616,12 @@
       "provider": "New York",
       "game": "Win 4",
       "edition": "Día",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "numbers": [
-        "01",
-        "03",
+        "02",
+        "00",
         "06",
-        "02"
+        "05"
       ],
       "provider_id": "new-york",
       "game_id": "win-4",
