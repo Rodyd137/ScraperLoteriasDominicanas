@@ -1,6 +1,6 @@
 {
   "source": "https://loteriasdominicanas.com",
-  "last_updated": "2026-12-18T18:38:16.264530Z",
+  "last_updated": "2026-12-18T19:24:23.885282Z",
   "draws": [
     {
       "provider": "Americanas",
@@ -225,11 +225,11 @@
       "provider": "Anguila",
       "game": "Anguila 3:00 PM",
       "edition": null,
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "numbers": [
-        "60",
-        "53",
-        "20"
+        "01",
+        "68",
+        "31"
       ],
       "provider_id": "anguila",
       "game_id": "anguila-3-00-pm",
@@ -1316,11 +1316,11 @@
       "provider": "Lotería Nacional",
       "game": "Gana Más",
       "edition": null,
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "numbers": [
-        "11",
-        "53",
-        "94"
+        "07",
+        "30",
+        "99"
       ],
       "provider_id": "loteria-nacional",
       "game_id": "gana-mas",
@@ -1331,13 +1331,13 @@
       "provider": "Lotería Nacional",
       "game": "Juega + Pega +",
       "edition": null,
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "numbers": [
+        "03",
+        "16",
+        "13",
         "08",
-        "07",
-        "01",
-        "26",
-        "24"
+        "11"
       ],
       "provider_id": "loteria-nacional",
       "game_id": "juega-pega",
@@ -1488,10 +1488,10 @@
       "provider": "Lotería Real",
       "game": "Súper Palé",
       "edition": null,
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "numbers": [
-        "87",
-        "11"
+        "60",
+        "07"
       ],
       "provider_id": "loteria-real",
       "game_id": "super-pale",
