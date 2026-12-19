@@ -1,16 +1,16 @@
 {
   "source": "https://loteriasdominicanas.com",
-  "last_updated": "2026-12-19T17:28:52.026385Z",
+  "last_updated": "2026-12-19T18:05:50.160504Z",
   "draws": [
     {
       "provider": "Americanas",
       "game": "Georgia",
       "edition": "Día",
-      "date": "2026-12-18",
+      "date": "2026-12-19",
       "numbers": [
-        "06",
-        "23",
-        "53"
+        "26",
+        "85",
+        "56"
       ],
       "provider_id": "americanas",
       "game_id": "georgia",
@@ -69,11 +69,11 @@
       "provider": "Americanas",
       "game": "New Jersey",
       "edition": "Día",
-      "date": "2026-12-18",
+      "date": "2026-12-19",
       "numbers": [
-        "55",
-        "18",
-        "34"
+        "75",
+        "53",
+        "39"
       ],
       "provider_id": "americanas",
       "game_id": "new-jersey",
@@ -210,11 +210,11 @@
       "provider": "Anguila",
       "game": "Anguila 2:00 PM",
       "edition": null,
-      "date": "2026-12-18",
+      "date": "2026-12-19",
       "numbers": [
-        "78",
-        "21",
-        "13"
+        "63",
+        "40",
+        "20"
       ],
       "provider_id": "anguila",
       "game_id": "anguila-2-00-pm",
@@ -1256,11 +1256,11 @@
       "provider": "Loteka",
       "game": "Quiniela",
       "edition": "Día",
-      "date": "2026-12-18",
+      "date": "2026-12-19",
       "numbers": [
-        "19",
-        "30",
-        "13"
+        "97",
+        "53",
+        "10"
       ],
       "provider_id": "loteka",
       "game_id": "quiniela",
