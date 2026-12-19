@@ -1,6 +1,6 @@
 {
   "source": "https://loteriasdominicanas.com",
-  "last_updated": "2026-12-19T02:59:06.504693Z",
+  "last_updated": "2026-12-19T08:54:55.838053Z",
   "draws": [
     {
       "provider": "Americanas",
@@ -21,11 +21,11 @@
       "provider": "Americanas",
       "game": "Georgia",
       "edition": "Noche",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "numbers": [
-        "30",
-        "09",
-        "28"
+        "06",
+        "61",
+        "85"
       ],
       "provider_id": "americanas",
       "game_id": "georgia",
@@ -51,14 +51,14 @@
       "provider": "Americanas",
       "game": "Mega Millions",
       "edition": null,
-      "date": "2026-12-11",
+      "date": "2026-12-18",
       "numbers": [
-        "19",
-        "40",
-        "33",
-        "41",
-        "10",
-        "01"
+        "55",
+        "50",
+        "17",
+        "48",
+        "70",
+        "13"
       ],
       "provider_id": "americanas",
       "game_id": "mega-millions",
@@ -84,11 +84,11 @@
       "provider": "Americanas",
       "game": "New Jersey",
       "edition": "Noche",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "numbers": [
-        "84",
-        "60",
-        "18"
+        "12",
+        "20",
+        "95"
       ],
       "provider_id": "americanas",
       "game_id": "new-jersey",
@@ -441,13 +441,13 @@
       "provider": "Florida",
       "game": "Fantasy 5",
       "edition": "Noche",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "numbers": [
-        "23",
-        "13",
-        "28",
-        "21",
-        "31"
+        "20",
+        "31",
+        "26",
+        "04",
+        "16"
       ],
       "provider_id": "florida",
       "game_id": "fantasy-5",
@@ -494,14 +494,14 @@
       "provider": "Florida",
       "game": "Jackpot Triple Play",
       "edition": null,
-      "date": "2026-12-15",
+      "date": "2026-12-18",
       "numbers": [
+        "46",
         "43",
+        "20",
+        "08",
         "34",
-        "23",
-        "11",
-        "31",
-        "40"
+        "35"
       ],
       "provider_id": "florida",
       "game_id": "jackpot-triple-play",
@@ -1515,14 +1515,14 @@
       "provider": "New York",
       "game": "Millionaire For Life",
       "edition": null,
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "numbers": [
-        "19",
-        "25",
+        "10",
+        "11",
         "27",
-        "30",
-        "33",
-        "02"
+        "28",
+        "51",
+        "01"
       ],
       "provider_id": "new-york",
       "game_id": "millionaire-for-life",
@@ -1567,11 +1567,11 @@
       "provider": "New York",
       "game": "Numbers",
       "edition": "Noche",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "numbers": [
-        "04",
-        "06",
-        "03"
+        "05",
+        "01",
+        "09"
       ],
       "provider_id": "new-york",
       "game_id": "numbers",
@@ -1599,13 +1599,13 @@
       "provider": "New York",
       "game": "Take 5",
       "edition": "Noche",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "numbers": [
-        "17",
-        "34",
-        "18",
-        "23",
-        "16"
+        "19",
+        "05",
+        "26",
+        "07",
+        "25"
       ],
       "provider_id": "new-york",
       "game_id": "take-5",
@@ -1632,12 +1632,12 @@
       "provider": "New York",
       "game": "Win 4",
       "edition": "Noche",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "numbers": [
-        "04",
-        "05",
-        "08",
-        "04"
+        "06",
+        "03",
+        "07",
+        "08"
       ],
       "provider_id": "new-york",
       "game_id": "win-4",
