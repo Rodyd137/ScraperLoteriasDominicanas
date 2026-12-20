@@ -1,6 +1,6 @@
 {
   "source": "https://loteriasdominicanas.com",
-  "last_updated": "2026-12-20T18:58:46.314185Z",
+  "last_updated": "2026-12-20T21:20:39.380956Z",
   "draws": [
     {
       "provider": "Americanas",
@@ -225,11 +225,11 @@
       "provider": "Anguila",
       "game": "Anguila 3:00 PM",
       "edition": null,
-      "date": "2026-12-19",
+      "date": "2026-12-20",
       "numbers": [
-        "12",
-        "38",
-        "22"
+        "36",
+        "13",
+        "66"
       ],
       "provider_id": "anguila",
       "game_id": "anguila-3-00-pm",
@@ -240,11 +240,11 @@
       "provider": "Anguila",
       "game": "Anguila 4:00 PM",
       "edition": null,
-      "date": "2026-12-19",
+      "date": "2026-12-20",
       "numbers": [
-        "18",
-        "98",
-        "52"
+        "12",
+        "58",
+        "76"
       ],
       "provider_id": "anguila",
       "game_id": "anguila-4-00-pm",
@@ -255,11 +255,11 @@
       "provider": "Anguila",
       "game": "Anguila 5:00 PM",
       "edition": null,
-      "date": "2026-12-19",
+      "date": "2026-12-20",
       "numbers": [
-        "83",
-        "56",
-        "72"
+        "78",
+        "47",
+        "13"
       ],
       "provider_id": "anguila",
       "game_id": "anguila-5-00-pm",
@@ -997,13 +997,13 @@
       "provider": "Leidsa",
       "game": "Loto Pool",
       "edition": null,
-      "date": "2026-12-19",
+      "date": "2026-12-20",
       "numbers": [
-        "24",
         "01",
-        "07",
-        "22",
-        "05"
+        "02",
+        "08",
+        "12",
+        "20"
       ],
       "provider_id": "leidsa",
       "game_id": "loto-pool",
@@ -1014,11 +1014,11 @@
       "provider": "Leidsa",
       "game": "Pega 3 Más",
       "edition": null,
-      "date": "2026-12-19",
+      "date": "2026-12-20",
       "numbers": [
-        "48",
-        "26",
-        "16"
+        "33",
+        "32",
+        "35"
       ],
       "provider_id": "leidsa",
       "game_id": "pega-3-mas",
@@ -1029,11 +1029,11 @@
       "provider": "Leidsa",
       "game": "Quiniela",
       "edition": null,
-      "date": "2026-12-19",
+      "date": "2026-12-20",
       "numbers": [
-        "20",
-        "65",
-        "46"
+        "93",
+        "32",
+        "22"
       ],
       "provider_id": "leidsa",
       "game_id": "quiniela",
@@ -1044,28 +1044,28 @@
       "provider": "Leidsa",
       "game": "Super Kino TV",
       "edition": null,
-      "date": "2026-12-19",
+      "date": "2026-12-20",
       "numbers": [
-        "57",
-        "63",
-        "21",
-        "44",
-        "60",
-        "50",
-        "77",
-        "81",
-        "42",
-        "70",
-        "69",
-        "34",
-        "12",
-        "45",
-        "47",
-        "48",
-        "17",
-        "41",
+        "68",
         "03",
-        "76"
+        "22",
+        "33",
+        "12",
+        "31",
+        "53",
+        "76",
+        "72",
+        "75",
+        "55",
+        "54",
+        "06",
+        "18",
+        "73",
+        "48",
+        "64",
+        "21",
+        "37",
+        "56"
       ],
       "provider_id": "leidsa",
       "game_id": "super-kino-tv",
@@ -1552,11 +1552,11 @@
       "provider": "New York",
       "game": "Numbers",
       "edition": "Día",
-      "date": "2026-12-19",
+      "date": "2026-12-20",
       "numbers": [
-        "02",
+        "08",
         "01",
-        "03"
+        "07"
       ],
       "provider_id": "new-york",
       "game_id": "numbers",
@@ -1582,13 +1582,13 @@
       "provider": "New York",
       "game": "Take 5",
       "edition": "Día",
-      "date": "2026-12-19",
+      "date": "2026-12-20",
       "numbers": [
-        "12",
-        "01",
-        "24",
-        "03",
-        "14"
+        "34",
+        "04",
+        "33",
+        "25",
+        "20"
       ],
       "provider_id": "new-york",
       "game_id": "take-5",
@@ -1616,12 +1616,12 @@
       "provider": "New York",
       "game": "Win 4",
       "edition": "Día",
-      "date": "2026-12-19",
+      "date": "2026-12-20",
       "numbers": [
-        "01",
         "07",
-        "08",
-        "09"
+        "03",
+        "09",
+        "07"
       ],
       "provider_id": "new-york",
       "game_id": "win-4",
