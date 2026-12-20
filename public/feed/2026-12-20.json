@@ -1,6 +1,6 @@
 {
   "source": "https://loteriasdominicanas.com",
-  "last_updated": "2026-12-20T18:08:16.783100Z",
+  "last_updated": "2026-12-20T18:58:46.314185Z",
   "draws": [
     {
       "provider": "Americanas",
@@ -424,13 +424,13 @@
       "provider": "Florida",
       "game": "Fantasy",
       "edition": "Día",
-      "date": "2026-12-19",
+      "date": "2026-12-20",
       "numbers": [
-        "01",
-        "29",
-        "31",
-        "15",
-        "07"
+        "12",
+        "34",
+        "24",
+        "19",
+        "26"
       ],
       "provider_id": "florida",
       "game_id": "fantasy",
@@ -512,11 +512,11 @@
       "provider": "Florida",
       "game": "Pick 2",
       "edition": "Día",
-      "date": "2026-12-19",
+      "date": "2026-12-20",
       "numbers": [
-        "01",
-        "00",
-        "04"
+        "05",
+        "04",
+        "06"
       ],
       "provider_id": "florida",
       "game_id": "pick-2",
@@ -542,12 +542,12 @@
       "provider": "Florida",
       "game": "Pick 3",
       "edition": "Día",
-      "date": "2026-12-19",
+      "date": "2026-12-20",
       "numbers": [
-        "04",
-        "04",
         "08",
-        "04"
+        "03",
+        "04",
+        "06"
       ],
       "provider_id": "florida",
       "game_id": "pick-3",
@@ -574,13 +574,13 @@
       "provider": "Florida",
       "game": "Pick 4",
       "edition": "Día",
-      "date": "2026-12-19",
+      "date": "2026-12-20",
       "numbers": [
-        "04",
-        "09",
+        "06",
+        "06",
         "01",
-        "03",
-        "04"
+        "09",
+        "06"
       ],
       "provider_id": "florida",
       "game_id": "pick-4",
@@ -608,14 +608,14 @@
       "provider": "Florida",
       "game": "Pick 5",
       "edition": "Día",
-      "date": "2026-12-19",
+      "date": "2026-12-20",
       "numbers": [
-        "05",
-        "00",
-        "02",
         "06",
+        "04",
         "05",
-        "04"
+        "07",
+        "03",
+        "06"
       ],
       "provider_id": "florida",
       "game_id": "pick-5",
@@ -1316,11 +1316,11 @@
       "provider": "Lotería Nacional",
       "game": "Gana Más",
       "edition": null,
-      "date": "2026-12-19",
+      "date": "2026-12-20",
       "numbers": [
-        "66",
-        "93",
-        "10"
+        "80",
+        "64",
+        "84"
       ],
       "provider_id": "loteria-nacional",
       "game_id": "gana-mas",
@@ -1331,13 +1331,13 @@
       "provider": "Lotería Nacional",
       "game": "Juega + Pega +",
       "edition": null,
-      "date": "2026-12-19",
+      "date": "2026-12-20",
       "numbers": [
-        "22",
-        "11",
-        "13",
+        "10",
+        "23",
+        "04",
         "09",
-        "11"
+        "21"
       ],
       "provider_id": "loteria-nacional",
       "game_id": "juega-pega",
@@ -1488,10 +1488,10 @@
       "provider": "Lotería Real",
       "game": "Súper Palé",
       "edition": null,
-      "date": "2026-12-19",
+      "date": "2026-12-20",
       "numbers": [
-        "38",
-        "66"
+        "62",
+        "80"
       ],
       "provider_id": "loteria-real",
       "game_id": "super-pale",
