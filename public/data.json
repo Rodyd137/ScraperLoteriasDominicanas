@@ -1,6 +1,6 @@
 {
   "source": "https://loteriasdominicanas.com",
-  "last_updated": "2026-12-20T01:41:36.680684Z",
+  "last_updated": "2026-12-20T02:44:33.478059Z",
   "draws": [
     {
       "provider": "Americanas",
@@ -165,10 +165,10 @@
       "provider": "Anguila",
       "game": "Anguila 10:00 PM",
       "edition": null,
-      "date": "2026-12-18",
+      "date": "2026-12-19",
       "numbers": [
-        "84",
-        "81",
+        "09",
+        "56",
         "58"
       ],
       "provider_id": "anguila",
@@ -1106,12 +1106,12 @@
       "provider": "LoteDom",
       "game": "Agarra 4",
       "edition": "Noche",
-      "date": "2026-12-18",
+      "date": "2026-12-19",
       "numbers": [
         "97",
-        "14",
-        "33",
-        "59"
+        "29",
+        "22",
+        "97"
       ],
       "provider_id": "lotedom",
       "game_id": "agarra-4",
@@ -1122,9 +1122,9 @@
       "provider": "LoteDom",
       "game": "El Quemaito",
       "edition": "Noche",
-      "date": "2026-12-18",
+      "date": "2026-12-19",
       "numbers": [
-        "59"
+        "97"
       ],
       "provider_id": "lotedom",
       "game_id": "el-quemaito",
@@ -1148,11 +1148,11 @@
       "provider": "LoteDom",
       "game": "LoteDom",
       "edition": "Noche",
-      "date": "2026-12-18",
+      "date": "2026-12-19",
       "numbers": [
         "97",
-        "14",
-        "33"
+        "29",
+        "22"
       ],
       "provider_id": "lotedom",
       "game_id": "lotedom",
@@ -1192,10 +1192,10 @@
       "provider": "LoteDom",
       "game": "Súper Palé",
       "edition": "Noche",
-      "date": "2026-12-18",
+      "date": "2026-12-19",
       "numbers": [
         "97",
-        "59"
+        "97"
       ],
       "provider_id": "lotedom",
       "game_id": "super-pale",
