@@ -1,6 +1,6 @@
 {
   "source": "https://loteriasdominicanas.com",
-  "last_updated": "2026-12-21T21:56:16.765456Z",
+  "last_updated": "2026-12-21T22:19:12.327818Z",
   "draws": [
     {
       "provider": "Americanas",
@@ -270,11 +270,11 @@
       "provider": "Anguila",
       "game": "Anguila 6:00 PM",
       "edition": null,
-      "date": "2026-12-20",
+      "date": "2026-12-21",
       "numbers": [
-        "66",
-        "00",
-        "80"
+        "08",
+        "93",
+        "20"
       ],
       "provider_id": "anguila",
       "game_id": "anguila-6-00-pm",
@@ -392,12 +392,12 @@
       "provider": "Anguila",
       "game": "La Cuarteta 6:00 PM",
       "edition": null,
-      "date": "2026-12-20",
+      "date": "2026-12-21",
       "numbers": [
-        "32",
-        "06",
-        "74",
-        "04"
+        "25",
+        "31",
+        "98",
+        "89"
       ],
       "provider_id": "anguila",
       "game_id": "la-cuarteta-6-00-pm",
@@ -962,11 +962,11 @@
       "provider": "La Suerte Dominicana",
       "game": "La Suerte",
       "edition": "Tarde",
-      "date": "2026-12-20",
+      "date": "2026-12-21",
       "numbers": [
-        "34",
-        "82",
-        "44"
+        "67",
+        "32",
+        "46"
       ],
       "provider_id": "la-suerte-dominicana",
       "game_id": "la-suerte",
