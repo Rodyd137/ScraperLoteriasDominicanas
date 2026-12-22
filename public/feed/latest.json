@@ -1,6 +1,6 @@
 {
   "source": "https://loteriasdominicanas.com",
-  "last_updated": "2026-12-22T20:38:13.884181Z",
+  "last_updated": "2026-12-22T22:53:10.488721Z",
   "draws": [
     {
       "provider": "Americanas",
@@ -255,11 +255,11 @@
       "provider": "Anguila",
       "game": "Anguila 5:00 PM",
       "edition": null,
-      "date": "2026-12-21",
+      "date": "2026-12-22",
       "numbers": [
-        "61",
-        "00",
-        "27"
+        "14",
+        "36",
+        "59"
       ],
       "provider_id": "anguila",
       "game_id": "anguila-5-00-pm",
@@ -270,11 +270,11 @@
       "provider": "Anguila",
       "game": "Anguila 6:00 PM",
       "edition": null,
-      "date": "2026-12-21",
+      "date": "2026-12-22",
       "numbers": [
-        "08",
-        "93",
-        "20"
+        "14",
+        "90",
+        "92"
       ],
       "provider_id": "anguila",
       "game_id": "anguila-6-00-pm",
@@ -392,12 +392,12 @@
       "provider": "Anguila",
       "game": "La Cuarteta 6:00 PM",
       "edition": null,
-      "date": "2026-12-21",
+      "date": "2026-12-22",
       "numbers": [
-        "25",
-        "31",
-        "98",
-        "89"
+        "92",
+        "54",
+        "21",
+        "27"
       ],
       "provider_id": "anguila",
       "game_id": "la-cuarteta-6-00-pm",
@@ -674,11 +674,11 @@
       "provider": "Haiti Bolet",
       "game": "Haiti Bolet 5:30 PM",
       "edition": null,
-      "date": "2026-12-21",
+      "date": "2026-12-22",
       "numbers": [
-        "46",
-        "94",
-        "67"
+        "76",
+        "61",
+        "96"
       ],
       "provider_id": "haiti-bolet",
       "game_id": "haiti-bolet-5-30-pm",
@@ -962,11 +962,11 @@
       "provider": "La Suerte Dominicana",
       "game": "La Suerte",
       "edition": "Tarde",
-      "date": "2026-12-21",
+      "date": "2026-12-22",
       "numbers": [
-        "67",
-        "32",
-        "46"
+        "80",
+        "39",
+        "98"
       ],
       "provider_id": "la-suerte-dominicana",
       "game_id": "la-suerte",
