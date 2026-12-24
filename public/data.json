@@ -1,6 +1,6 @@
 {
   "source": "https://loteriasdominicanas.com",
-  "last_updated": "2026-12-24T19:26:09.517773Z",
+  "last_updated": "2026-12-24T19:46:05.854131Z",
   "draws": [
     {
       "provider": "Americanas",
@@ -1552,11 +1552,11 @@
       "provider": "New York",
       "game": "Numbers",
       "edition": "Día",
-      "date": "2026-12-23",
+      "date": "2026-12-24",
       "numbers": [
-        "03",
-        "00",
-        "04"
+        "04",
+        "06",
+        "02"
       ],
       "provider_id": "new-york",
       "game_id": "numbers",
@@ -1582,13 +1582,13 @@
       "provider": "New York",
       "game": "Take 5",
       "edition": "Día",
-      "date": "2026-12-23",
+      "date": "2026-12-24",
       "numbers": [
-        "35",
-        "15",
-        "29",
-        "06",
-        "14"
+        "04",
+        "05",
+        "33",
+        "39",
+        "03"
       ],
       "provider_id": "new-york",
       "game_id": "take-5",
@@ -1616,10 +1616,10 @@
       "provider": "New York",
       "game": "Win 4",
       "edition": "Día",
-      "date": "2026-12-23",
+      "date": "2026-12-24",
       "numbers": [
-        "07",
-        "02",
+        "04",
+        "03",
         "09",
         "08"
       ],
