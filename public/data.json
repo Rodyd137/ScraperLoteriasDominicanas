@@ -1,6 +1,6 @@
 {
   "source": "https://loteriasdominicanas.com",
-  "last_updated": "2026-12-24T01:09:42.849830Z",
+  "last_updated": "2026-12-24T03:01:07.600288Z",
   "draws": [
     {
       "provider": "Americanas",
@@ -165,11 +165,11 @@
       "provider": "Anguila",
       "game": "Anguila 10:00 PM",
       "edition": null,
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "numbers": [
-        "06",
-        "07",
-        "56"
+        "45",
+        "70",
+        "99"
       ],
       "provider_id": "anguila",
       "game_id": "anguila-10-00-pm",
@@ -527,11 +527,11 @@
       "provider": "Florida",
       "game": "Pick 2",
       "edition": "Noche",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "numbers": [
-        "07",
-        "05",
-        "05"
+        "04",
+        "02",
+        "08"
       ],
       "provider_id": "florida",
       "game_id": "pick-2",
@@ -558,12 +558,12 @@
       "provider": "Florida",
       "game": "Pick 3",
       "edition": "Noche",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "numbers": [
+        "08",
         "06",
-        "06",
-        "02",
-        "05"
+        "03",
+        "08"
       ],
       "provider_id": "florida",
       "game_id": "pick-3",
@@ -591,13 +591,13 @@
       "provider": "Florida",
       "game": "Pick 4",
       "edition": "Noche",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "numbers": [
-        "03",
-        "03",
-        "03",
-        "03",
-        "05"
+        "02",
+        "01",
+        "08",
+        "04",
+        "08"
       ],
       "provider_id": "florida",
       "game_id": "pick-4",
@@ -626,14 +626,14 @@
       "provider": "Florida",
       "game": "Pick 5",
       "edition": "Noche",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "numbers": [
+        "08",
+        "02",
+        "02",
         "01",
-        "00",
-        "01",
-        "07",
-        "05",
-        "05"
+        "04",
+        "08"
       ],
       "provider_id": "florida",
       "game_id": "pick-5",
@@ -1106,12 +1106,12 @@
       "provider": "LoteDom",
       "game": "Agarra 4",
       "edition": "Noche",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "numbers": [
-        "72",
-        "18",
-        "60",
-        "02"
+        "50",
+        "62",
+        "53",
+        "20"
       ],
       "provider_id": "lotedom",
       "game_id": "agarra-4",
@@ -1122,9 +1122,9 @@
       "provider": "LoteDom",
       "game": "El Quemaito",
       "edition": "Noche",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "numbers": [
-        "02"
+        "20"
       ],
       "provider_id": "lotedom",
       "game_id": "el-quemaito",
@@ -1148,11 +1148,11 @@
       "provider": "LoteDom",
       "game": "LoteDom",
       "edition": "Noche",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "numbers": [
-        "72",
-        "18",
-        "60"
+        "50",
+        "62",
+        "53"
       ],
       "provider_id": "lotedom",
       "game_id": "lotedom",
@@ -1192,10 +1192,10 @@
       "provider": "LoteDom",
       "game": "Súper Palé",
       "edition": "Noche",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "numbers": [
-        "72",
-        "02"
+        "50",
+        "20"
       ],
       "provider_id": "lotedom",
       "game_id": "super-pale",
@@ -1533,15 +1533,15 @@
       "provider": "New York",
       "game": "New York Lotto",
       "edition": null,
-      "date": "2026-12-19",
+      "date": "2026-12-23",
       "numbers": [
-        "17",
-        "09",
-        "08",
-        "35",
-        "42",
-        "27",
-        "39"
+        "40",
+        "06",
+        "13",
+        "51",
+        "18",
+        "41",
+        "44"
       ],
       "provider_id": "new-york",
       "game_id": "new-york-lotto",
