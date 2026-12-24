@@ -1,6 +1,6 @@
 {
   "source": "https://loteriasdominicanas.com",
-  "last_updated": "2026-12-24T18:19:34.590841Z",
+  "last_updated": "2026-12-24T19:26:09.517773Z",
   "draws": [
     {
       "provider": "Americanas",
@@ -225,11 +225,11 @@
       "provider": "Anguila",
       "game": "Anguila 3:00 PM",
       "edition": null,
-      "date": "2026-12-23",
+      "date": "2026-12-24",
       "numbers": [
-        "90",
-        "20",
-        "75"
+        "54",
+        "89",
+        "97"
       ],
       "provider_id": "anguila",
       "game_id": "anguila-3-00-pm",
@@ -512,11 +512,11 @@
       "provider": "Florida",
       "game": "Pick 2",
       "edition": "Día",
-      "date": "2026-12-23",
+      "date": "2026-12-24",
       "numbers": [
         "01",
-        "08",
-        "01"
+        "09",
+        "07"
       ],
       "provider_id": "florida",
       "game_id": "pick-2",
@@ -542,12 +542,12 @@
       "provider": "Florida",
       "game": "Pick 3",
       "edition": "Día",
-      "date": "2026-12-23",
+      "date": "2026-12-24",
       "numbers": [
-        "00",
-        "08",
         "03",
-        "01"
+        "04",
+        "05",
+        "07"
       ],
       "provider_id": "florida",
       "game_id": "pick-3",
@@ -574,13 +574,13 @@
       "provider": "Florida",
       "game": "Pick 4",
       "edition": "Día",
-      "date": "2026-12-23",
+      "date": "2026-12-24",
       "numbers": [
-        "00",
-        "02",
-        "02",
+        "03",
+        "05",
         "09",
-        "01"
+        "09",
+        "07"
       ],
       "provider_id": "florida",
       "game_id": "pick-4",
@@ -608,14 +608,14 @@
       "provider": "Florida",
       "game": "Pick 5",
       "edition": "Día",
-      "date": "2026-12-23",
+      "date": "2026-12-24",
       "numbers": [
-        "05",
-        "04",
+        "02",
+        "06",
         "09",
-        "05",
-        "03",
-        "01"
+        "04",
+        "00",
+        "07"
       ],
       "provider_id": "florida",
       "game_id": "pick-5",
@@ -886,9 +886,9 @@
       "provider": "La Primera",
       "game": "El Quinielón",
       "edition": "Noche",
-      "date": "2026-12-23",
+      "date": "2026-12-24",
       "numbers": [
-        "76"
+        "31"
       ],
       "provider_id": "la-primera",
       "game_id": "el-quinielon",
@@ -899,14 +899,14 @@
       "provider": "La Primera",
       "game": "Loto 5",
       "edition": null,
-      "date": "2026-12-23",
+      "date": "2026-12-24",
       "numbers": [
-        "26",
-        "21",
-        "28",
-        "31",
-        "29",
-        "09"
+        "04",
+        "30",
+        "07",
+        "13",
+        "06",
+        "10"
       ],
       "provider_id": "la-primera",
       "game_id": "loto-5",
@@ -932,11 +932,11 @@
       "provider": "La Primera",
       "game": "Quiniela",
       "edition": "Noche",
-      "date": "2026-12-23",
+      "date": "2026-12-24",
       "numbers": [
-        "40",
-        "72",
-        "89"
+        "82",
+        "10",
+        "65"
       ],
       "provider_id": "la-primera",
       "game_id": "quiniela",
