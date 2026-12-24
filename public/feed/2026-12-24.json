@@ -1,6 +1,6 @@
 {
   "source": "https://loteriasdominicanas.com",
-  "last_updated": "2026-12-24T03:59:48.036751Z",
+  "last_updated": "2026-12-24T11:10:59.170078Z",
   "draws": [
     {
       "provider": "Americanas",
@@ -21,11 +21,11 @@
       "provider": "Americanas",
       "game": "Georgia",
       "edition": "Noche",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "numbers": [
-        "29",
-        "54",
-        "35"
+        "59",
+        "06",
+        "18"
       ],
       "provider_id": "americanas",
       "game_id": "georgia",
@@ -99,14 +99,14 @@
       "provider": "Americanas",
       "game": "PowerBall",
       "edition": null,
-      "date": "2026-12-21",
+      "date": "2026-12-23",
       "numbers": [
-        "10",
-        "28",
-        "52",
-        "06",
-        "03",
-        "08"
+        "31",
+        "64",
+        "46",
+        "55",
+        "41",
+        "19"
       ],
       "provider_id": "americanas",
       "game_id": "powerball",
@@ -117,14 +117,14 @@
       "provider": "Americanas",
       "game": "PowerBall Double Play",
       "edition": null,
-      "date": "2026-12-21",
+      "date": "2026-12-23",
       "numbers": [
-        "26",
-        "48",
-        "55",
-        "32",
-        "12",
-        "15"
+        "31",
+        "39",
+        "18",
+        "56",
+        "20",
+        "03"
       ],
       "provider_id": "americanas",
       "game_id": "powerball-double-play",
@@ -441,13 +441,13 @@
       "provider": "Florida",
       "game": "Fantasy 5",
       "edition": "Noche",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "numbers": [
-        "33",
-        "04",
-        "23",
+        "03",
         "32",
-        "30"
+        "12",
+        "04",
+        "35"
       ],
       "provider_id": "florida",
       "game_id": "fantasy-5",
@@ -458,14 +458,14 @@
       "provider": "Florida",
       "game": "Florida Lotto",
       "edition": null,
-      "date": "2026-12-19",
+      "date": "2026-12-23",
       "numbers": [
-        "41",
-        "04",
-        "39",
-        "43",
-        "09",
-        "52"
+        "44",
+        "51",
+        "30",
+        "38",
+        "16",
+        "32"
       ],
       "provider_id": "florida",
       "game_id": "florida-lotto",
@@ -476,14 +476,14 @@
       "provider": "Florida",
       "game": "Florida Lotto Double Play",
       "edition": null,
-      "date": "2026-12-19",
+      "date": "2026-12-23",
       "numbers": [
-        "17",
+        "45",
+        "51",
         "29",
-        "42",
-        "25",
-        "14",
-        "51"
+        "43",
+        "13",
+        "06"
       ],
       "provider_id": "florida",
       "game_id": "florida-lotto-double-play",
@@ -1515,13 +1515,13 @@
       "provider": "New York",
       "game": "Millionaire For Life",
       "edition": null,
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "numbers": [
-        "12",
-        "17",
-        "18",
-        "31",
-        "53",
+        "04",
+        "08",
+        "36",
+        "38",
+        "58",
         "01"
       ],
       "provider_id": "new-york",
