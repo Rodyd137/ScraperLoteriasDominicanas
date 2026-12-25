@@ -1,6 +1,6 @@
 {
   "source": "https://loteriasdominicanas.com",
-  "last_updated": "2026-12-25T18:21:03.985348Z",
+  "last_updated": "2026-12-25T19:13:43.224211Z",
   "draws": [
     {
       "provider": "Americanas",
@@ -512,11 +512,11 @@
       "provider": "Florida",
       "game": "Pick 2",
       "edition": "Día",
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "numbers": [
-        "01",
-        "09",
-        "07"
+        "04",
+        "03",
+        "00"
       ],
       "provider_id": "florida",
       "game_id": "pick-2",
@@ -542,12 +542,12 @@
       "provider": "Florida",
       "game": "Pick 3",
       "edition": "Día",
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "numbers": [
-        "03",
-        "04",
+        "09",
         "05",
-        "07"
+        "03",
+        "00"
       ],
       "provider_id": "florida",
       "game_id": "pick-3",
@@ -574,13 +574,13 @@
       "provider": "Florida",
       "game": "Pick 4",
       "edition": "Día",
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "numbers": [
-        "03",
         "05",
-        "09",
-        "09",
-        "07"
+        "04",
+        "00",
+        "01",
+        "00"
       ],
       "provider_id": "florida",
       "game_id": "pick-4",
@@ -608,14 +608,14 @@
       "provider": "Florida",
       "game": "Pick 5",
       "edition": "Día",
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "numbers": [
         "02",
+        "02",
         "06",
-        "09",
         "04",
-        "00",
-        "07"
+        "05",
+        "00"
       ],
       "provider_id": "florida",
       "game_id": "pick-5",
