@@ -1,16 +1,16 @@
 {
   "source": "https://loteriasdominicanas.com",
-  "last_updated": "2026-12-25T11:19:44.895945Z",
+  "last_updated": "2026-12-25T18:21:03.985348Z",
   "draws": [
     {
       "provider": "Americanas",
       "game": "Georgia",
       "edition": "Día",
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "numbers": [
-        "16",
-        "95",
-        "07"
+        "74",
+        "73",
+        "81"
       ],
       "provider_id": "americanas",
       "game_id": "georgia",
@@ -424,13 +424,13 @@
       "provider": "Florida",
       "game": "Fantasy",
       "edition": "Día",
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "numbers": [
-        "31",
-        "34",
+        "32",
+        "07",
+        "10",
         "09",
-        "28",
-        "15"
+        "31"
       ],
       "provider_id": "florida",
       "game_id": "fantasy",
@@ -873,9 +873,9 @@
       "provider": "La Primera",
       "game": "El Quinielón",
       "edition": "Día",
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "numbers": [
-        "46"
+        "56"
       ],
       "provider_id": "la-primera",
       "game_id": "el-quinielon",
@@ -917,11 +917,11 @@
       "provider": "La Primera",
       "game": "Quiniela",
       "edition": "Medio Día",
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "numbers": [
-        "01",
-        "29",
-        "31"
+        "30",
+        "55",
+        "17"
       ],
       "provider_id": "la-primera",
       "game_id": "quiniela",
@@ -1090,12 +1090,12 @@
       "provider": "LoteDom",
       "game": "Agarra 4",
       "edition": null,
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "numbers": [
-        "91",
-        "27",
-        "68",
-        "65"
+        "59",
+        "02",
+        "32",
+        "91"
       ],
       "provider_id": "lotedom",
       "game_id": "agarra-4",
@@ -1135,9 +1135,9 @@
       "provider": "LoteDom",
       "game": "El Quemaito Mayor",
       "edition": null,
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "numbers": [
-        "65"
+        "91"
       ],
       "provider_id": "lotedom",
       "game_id": "el-quemaito-mayor",
@@ -1163,11 +1163,11 @@
       "provider": "LoteDom",
       "game": "Quiniela",
       "edition": null,
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "numbers": [
-        "91",
-        "27",
-        "68"
+        "59",
+        "02",
+        "32"
       ],
       "provider_id": "lotedom",
       "game_id": "quiniela",
@@ -1178,10 +1178,10 @@
       "provider": "LoteDom",
       "game": "Súper Palé",
       "edition": null,
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "numbers": [
-        "91",
-        "65"
+        "59",
+        "91"
       ],
       "provider_id": "lotedom",
       "game_id": "super-pale",
@@ -1395,12 +1395,12 @@
       "provider": "Lotería Real",
       "game": "Loto Pool",
       "edition": null,
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "numbers": [
-        "11",
         "86",
-        "06",
-        "93"
+        "89",
+        "95",
+        "41"
       ],
       "provider_id": "loteria-real",
       "game_id": "loto-pool",
@@ -1445,11 +1445,11 @@
       "provider": "Lotería Real",
       "game": "Nueva Yol Real",
       "edition": null,
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "numbers": [
-        "65",
-        "21",
-        "32"
+        "60",
+        "82",
+        "25"
       ],
       "provider_id": "loteria-real",
       "game_id": "nueva-yol-real",
@@ -1460,11 +1460,11 @@
       "provider": "Lotería Real",
       "game": "Quiniela",
       "edition": null,
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "numbers": [
-        "59",
-        "26",
-        "27"
+        "34",
+        "87",
+        "03"
       ],
       "provider_id": "loteria-real",
       "game_id": "quiniela",
@@ -1502,9 +1502,9 @@
       "provider": "Lotería Real",
       "game": "Tu Fecha Real",
       "edition": null,
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "numbers": [
-        "00"
+        "19"
       ],
       "provider_id": "loteria-real",
       "game_id": "tu-fecha-real",
