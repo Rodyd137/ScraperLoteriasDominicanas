@@ -1,6 +1,6 @@
 {
   "source": "https://loteriasdominicanas.com",
-  "last_updated": "2026-12-26T17:56:34.978057Z",
+  "last_updated": "2026-12-26T18:37:53.159957Z",
   "draws": [
     {
       "provider": "Americanas",
@@ -69,11 +69,11 @@
       "provider": "Americanas",
       "game": "New Jersey",
       "edition": "Día",
-      "date": "2026-12-24",
+      "date": "2026-12-26",
       "numbers": [
-        "59",
-        "50",
-        "98"
+        "85",
+        "15",
+        "55"
       ],
       "provider_id": "americanas",
       "game_id": "new-jersey",
@@ -210,11 +210,11 @@
       "provider": "Anguila",
       "game": "Anguila 2:00 PM",
       "edition": null,
-      "date": "2026-12-24",
+      "date": "2026-12-26",
       "numbers": [
-        "61",
-        "54",
-        "86"
+        "11",
+        "91",
+        "41"
       ],
       "provider_id": "anguila",
       "game_id": "anguila-2-00-pm",
@@ -424,13 +424,13 @@
       "provider": "Florida",
       "game": "Fantasy",
       "edition": "Día",
-      "date": "2026-12-25",
+      "date": "2026-12-26",
       "numbers": [
-        "32",
-        "07",
-        "10",
-        "09",
-        "31"
+        "13",
+        "22",
+        "33",
+        "30",
+        "11"
       ],
       "provider_id": "florida",
       "game_id": "fantasy",
@@ -512,11 +512,11 @@
       "provider": "Florida",
       "game": "Pick 2",
       "edition": "Día",
-      "date": "2026-12-25",
+      "date": "2026-12-26",
       "numbers": [
-        "04",
         "03",
-        "00"
+        "07",
+        "05"
       ],
       "provider_id": "florida",
       "game_id": "pick-2",
@@ -542,12 +542,12 @@
       "provider": "Florida",
       "game": "Pick 3",
       "edition": "Día",
-      "date": "2026-12-25",
+      "date": "2026-12-26",
       "numbers": [
-        "09",
+        "06",
         "05",
-        "03",
-        "00"
+        "00",
+        "05"
       ],
       "provider_id": "florida",
       "game_id": "pick-3",
@@ -574,13 +574,13 @@
       "provider": "Florida",
       "game": "Pick 4",
       "edition": "Día",
-      "date": "2026-12-25",
+      "date": "2026-12-26",
       "numbers": [
-        "05",
-        "04",
+        "07",
+        "09",
         "00",
-        "01",
-        "00"
+        "06",
+        "05"
       ],
       "provider_id": "florida",
       "game_id": "pick-4",
@@ -608,14 +608,14 @@
       "provider": "Florida",
       "game": "Pick 5",
       "edition": "Día",
-      "date": "2026-12-25",
+      "date": "2026-12-26",
       "numbers": [
+        "01",
         "02",
-        "02",
-        "06",
-        "04",
-        "05",
-        "00"
+        "07",
+        "07",
+        "03",
+        "05"
       ],
       "provider_id": "florida",
       "game_id": "pick-5",
