@@ -1,6 +1,6 @@
 {
   "source": "https://loteriasdominicanas.com",
-  "last_updated": "2026-12-26T03:44:39.072127Z",
+  "last_updated": "2026-12-26T10:38:14.609642Z",
   "draws": [
     {
       "provider": "Americanas",
@@ -21,11 +21,11 @@
       "provider": "Americanas",
       "game": "Georgia",
       "edition": "Noche",
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "numbers": [
-        "99",
-        "41",
-        "06"
+        "84",
+        "10",
+        "82"
       ],
       "provider_id": "americanas",
       "game_id": "georgia",
@@ -51,14 +51,14 @@
       "provider": "Americanas",
       "game": "Mega Millions",
       "edition": null,
-      "date": "2026-12-22",
+      "date": "2026-12-25",
       "numbers": [
-        "50",
-        "32",
-        "20",
-        "13",
-        "17",
-        "20"
+        "65",
+        "42",
+        "18",
+        "03",
+        "30",
+        "06"
       ],
       "provider_id": "americanas",
       "game_id": "mega-millions",
@@ -441,13 +441,13 @@
       "provider": "Florida",
       "game": "Fantasy 5",
       "edition": "Noche",
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "numbers": [
-        "23",
-        "14",
-        "12",
-        "20",
-        "03"
+        "33",
+        "05",
+        "28",
+        "17",
+        "07"
       ],
       "provider_id": "florida",
       "game_id": "fantasy-5",
@@ -494,14 +494,14 @@
       "provider": "Florida",
       "game": "Jackpot Triple Play",
       "edition": null,
-      "date": "2026-12-22",
+      "date": "2026-12-25",
       "numbers": [
-        "07",
-        "43",
-        "28",
-        "35",
-        "41",
-        "32"
+        "30",
+        "22",
+        "17",
+        "33",
+        "31",
+        "35"
       ],
       "provider_id": "florida",
       "game_id": "jackpot-triple-play",
@@ -1515,14 +1515,14 @@
       "provider": "New York",
       "game": "Millionaire For Life",
       "edition": null,
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "numbers": [
-        "05",
-        "12",
-        "25",
-        "46",
-        "49",
-        "04"
+        "01",
+        "15",
+        "17",
+        "35",
+        "45",
+        "03"
       ],
       "provider_id": "new-york",
       "game_id": "millionaire-for-life",
