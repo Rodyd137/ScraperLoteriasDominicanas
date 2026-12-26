@@ -1,16 +1,16 @@
 {
   "source": "https://loteriasdominicanas.com",
-  "last_updated": "2026-12-26T16:45:57.892190Z",
+  "last_updated": "2026-12-26T17:56:34.978057Z",
   "draws": [
     {
       "provider": "Americanas",
       "game": "Georgia",
       "edition": "Día",
-      "date": "2026-12-25",
+      "date": "2026-12-26",
       "numbers": [
-        "74",
-        "73",
-        "81"
+        "91",
+        "07",
+        "45"
       ],
       "provider_id": "americanas",
       "game_id": "georgia",
@@ -135,11 +135,11 @@
       "provider": "Anguila",
       "game": "Anguila 1:00 PM",
       "edition": null,
-      "date": "2026-12-24",
+      "date": "2026-12-26",
       "numbers": [
-        "41",
-        "69",
-        "85"
+        "11",
+        "81",
+        "64"
       ],
       "provider_id": "anguila",
       "game_id": "anguila-1-00-pm",
@@ -360,12 +360,12 @@
       "provider": "Anguila",
       "game": "La Cuarteta 1:00 PM",
       "edition": null,
-      "date": "2026-12-24",
+      "date": "2026-12-26",
       "numbers": [
-        "25",
-        "75",
-        "52",
-        "50"
+        "79",
+        "81",
+        "46",
+        "66"
       ],
       "provider_id": "anguila",
       "game_id": "la-cuarteta-1-00-pm",
@@ -1256,11 +1256,11 @@
       "provider": "Loteka",
       "game": "Quiniela",
       "edition": "Día",
-      "date": "2026-12-24",
+      "date": "2026-12-26",
       "numbers": [
-        "97",
-        "62",
-        "69"
+        "20",
+        "75",
+        "98"
       ],
       "provider_id": "loteka",
       "game_id": "quiniela",
@@ -1395,12 +1395,12 @@
       "provider": "Lotería Real",
       "game": "Loto Pool",
       "edition": null,
-      "date": "2026-12-25",
+      "date": "2026-12-26",
       "numbers": [
-        "86",
-        "89",
-        "95",
-        "41"
+        "26",
+        "69",
+        "58",
+        "23"
       ],
       "provider_id": "loteria-real",
       "game_id": "loto-pool",
@@ -1445,11 +1445,11 @@
       "provider": "Lotería Real",
       "game": "Nueva Yol Real",
       "edition": null,
-      "date": "2026-12-25",
+      "date": "2026-12-26",
       "numbers": [
-        "60",
-        "82",
-        "25"
+        "23",
+        "80",
+        "98"
       ],
       "provider_id": "loteria-real",
       "game_id": "nueva-yol-real",
@@ -1460,11 +1460,11 @@
       "provider": "Lotería Real",
       "game": "Quiniela",
       "edition": null,
-      "date": "2026-12-25",
+      "date": "2026-12-26",
       "numbers": [
-        "34",
-        "87",
-        "03"
+        "52",
+        "73",
+        "34"
       ],
       "provider_id": "loteria-real",
       "game_id": "quiniela",
@@ -1502,9 +1502,9 @@
       "provider": "Lotería Real",
       "game": "Tu Fecha Real",
       "edition": null,
-      "date": "2026-12-25",
+      "date": "2026-12-26",
       "numbers": [
-        "19"
+        "09"
       ],
       "provider_id": "loteria-real",
       "game_id": "tu-fecha-real",
