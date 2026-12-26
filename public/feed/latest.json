@@ -1,6 +1,6 @@
 {
   "source": "https://loteriasdominicanas.com",
-  "last_updated": "2026-12-25T22:39:28.527678Z",
+  "last_updated": "2026-12-26T00:53:58.413979Z",
   "draws": [
     {
       "provider": "Americanas",
@@ -36,11 +36,11 @@
       "provider": "Americanas",
       "game": "Georgia",
       "edition": "Tarde",
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "numbers": [
-        "85",
-        "34",
-        "76"
+        "40",
+        "45",
+        "97"
       ],
       "provider_id": "americanas",
       "game_id": "georgia",
@@ -1363,13 +1363,13 @@
       "provider": "Lotería Real",
       "game": "Chance Real",
       "edition": null,
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "numbers": [
-        "12",
-        "01",
-        "59",
-        "34",
-        "42"
+        "78",
+        "45",
+        "33",
+        "19",
+        "67"
       ],
       "provider_id": "loteria-real",
       "game_id": "chance-real",
@@ -1380,11 +1380,11 @@
       "provider": "Lotería Real",
       "game": "Lotería Real",
       "edition": "Noche",
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "numbers": [
-        "38",
-        "59",
-        "69"
+        "53",
+        "17",
+        "44"
       ],
       "provider_id": "loteria-real",
       "game_id": "loteria-real",
@@ -1411,12 +1411,12 @@
       "provider": "Lotería Real",
       "game": "Loto Pool",
       "edition": "Noche",
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "numbers": [
-        "38",
-        "51",
-        "87",
-        "39"
+        "88",
+        "08",
+        "61",
+        "34"
       ],
       "provider_id": "loteria-real",
       "game_id": "loto-pool",
@@ -1427,14 +1427,14 @@
       "provider": "Lotería Real",
       "game": "Loto Real",
       "edition": null,
-      "date": "2026-12-22",
+      "date": "2026-12-25",
       "numbers": [
-        "17",
-        "35",
-        "31",
-        "20",
-        "33",
-        "18"
+        "24",
+        "30",
+        "32",
+        "13",
+        "16",
+        "01"
       ],
       "provider_id": "loteria-real",
       "game_id": "loto-real",
@@ -1475,9 +1475,9 @@
       "provider": "Lotería Real",
       "game": "Repartidera Real",
       "edition": null,
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "numbers": [
-        "08"
+        "63"
       ],
       "provider_id": "loteria-real",
       "game_id": "repartidera-real",
