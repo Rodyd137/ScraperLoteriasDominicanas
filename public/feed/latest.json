@@ -1,16 +1,16 @@
 {
   "source": "https://loteriasdominicanas.com",
-  "last_updated": "2026-12-27T17:17:37.141063Z",
+  "last_updated": "2026-12-27T18:22:24.387557Z",
   "draws": [
     {
       "provider": "Americanas",
       "game": "Georgia",
       "edition": "Día",
-      "date": "2026-12-26",
+      "date": "2026-12-27",
       "numbers": [
-        "91",
-        "07",
-        "45"
+        "18",
+        "74",
+        "21"
       ],
       "provider_id": "americanas",
       "game_id": "georgia",
@@ -69,11 +69,11 @@
       "provider": "Americanas",
       "game": "New Jersey",
       "edition": "Día",
-      "date": "2026-12-26",
+      "date": "2026-12-27",
       "numbers": [
-        "85",
-        "15",
-        "55"
+        "04",
+        "03",
+        "20"
       ],
       "provider_id": "americanas",
       "game_id": "new-jersey",
@@ -210,11 +210,11 @@
       "provider": "Anguila",
       "game": "Anguila 2:00 PM",
       "edition": null,
-      "date": "2026-12-26",
+      "date": "2026-12-27",
       "numbers": [
-        "11",
-        "91",
-        "41"
+        "85",
+        "28",
+        "07"
       ],
       "provider_id": "anguila",
       "game_id": "anguila-2-00-pm",
@@ -424,13 +424,13 @@
       "provider": "Florida",
       "game": "Fantasy",
       "edition": "Día",
-      "date": "2026-12-26",
+      "date": "2026-12-27",
       "numbers": [
-        "13",
-        "22",
-        "33",
-        "30",
-        "11"
+        "34",
+        "16",
+        "20",
+        "11",
+        "23"
       ],
       "provider_id": "florida",
       "game_id": "fantasy",
@@ -1256,11 +1256,11 @@
       "provider": "Loteka",
       "game": "Quiniela",
       "edition": "Día",
-      "date": "2026-12-26",
+      "date": "2026-12-27",
       "numbers": [
-        "20",
-        "75",
-        "98"
+        "21",
+        "33",
+        "34"
       ],
       "provider_id": "loteka",
       "game_id": "quiniela",
