@@ -1,6 +1,6 @@
 {
   "source": "https://loteriasdominicanas.com",
-  "last_updated": "2026-12-27T18:22:24.387557Z",
+  "last_updated": "2026-12-27T18:42:13.444719Z",
   "draws": [
     {
       "provider": "Americanas",
@@ -512,11 +512,11 @@
       "provider": "Florida",
       "game": "Pick 2",
       "edition": "Día",
-      "date": "2026-12-26",
+      "date": "2026-12-27",
       "numbers": [
-        "03",
-        "07",
-        "05"
+        "08",
+        "04",
+        "04"
       ],
       "provider_id": "florida",
       "game_id": "pick-2",
@@ -542,12 +542,12 @@
       "provider": "Florida",
       "game": "Pick 3",
       "edition": "Día",
-      "date": "2026-12-26",
+      "date": "2026-12-27",
       "numbers": [
-        "06",
+        "04",
         "05",
-        "00",
-        "05"
+        "07",
+        "04"
       ],
       "provider_id": "florida",
       "game_id": "pick-3",
@@ -574,13 +574,13 @@
       "provider": "Florida",
       "game": "Pick 4",
       "edition": "Día",
-      "date": "2026-12-26",
+      "date": "2026-12-27",
       "numbers": [
-        "07",
-        "09",
-        "00",
-        "06",
-        "05"
+        "08",
+        "05",
+        "08",
+        "03",
+        "04"
       ],
       "provider_id": "florida",
       "game_id": "pick-4",
@@ -608,14 +608,14 @@
       "provider": "Florida",
       "game": "Pick 5",
       "edition": "Día",
-      "date": "2026-12-26",
+      "date": "2026-12-27",
       "numbers": [
-        "01",
-        "02",
         "07",
-        "07",
+        "05",
+        "09",
+        "00",
         "03",
-        "05"
+        "04"
       ],
       "provider_id": "florida",
       "game_id": "pick-5",
@@ -1331,13 +1331,13 @@
       "provider": "Lotería Nacional",
       "game": "Juega + Pega +",
       "edition": null,
-      "date": "2026-12-26",
+      "date": "2026-12-27",
       "numbers": [
-        "12",
-        "11",
-        "12",
-        "24",
-        "16"
+        "01",
+        "15",
+        "09",
+        "08",
+        "03"
       ],
       "provider_id": "loteria-nacional",
       "game_id": "juega-pega",
