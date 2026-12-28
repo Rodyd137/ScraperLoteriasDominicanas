@@ -1,6 +1,6 @@
 {
   "source": "https://loteriasdominicanas.com",
-  "last_updated": "2026-12-28T02:40:49.646262Z",
+  "last_updated": "2026-12-28T03:48:23.759765Z",
   "draws": [
     {
       "provider": "Americanas",
@@ -527,11 +527,11 @@
       "provider": "Florida",
       "game": "Pick 2",
       "edition": "Noche",
-      "date": "2026-12-26",
+      "date": "2026-12-27",
       "numbers": [
-        "03",
-        "03",
-        "02"
+        "06",
+        "01",
+        "09"
       ],
       "provider_id": "florida",
       "game_id": "pick-2",
@@ -558,12 +558,12 @@
       "provider": "Florida",
       "game": "Pick 3",
       "edition": "Noche",
-      "date": "2026-12-26",
+      "date": "2026-12-27",
       "numbers": [
-        "06",
-        "06",
-        "09",
-        "02"
+        "00",
+        "04",
+        "01",
+        "09"
       ],
       "provider_id": "florida",
       "game_id": "pick-3",
@@ -591,13 +591,13 @@
       "provider": "Florida",
       "game": "Pick 4",
       "edition": "Noche",
-      "date": "2026-12-26",
+      "date": "2026-12-27",
       "numbers": [
+        "07",
         "01",
         "02",
-        "03",
-        "07",
-        "02"
+        "09",
+        "09"
       ],
       "provider_id": "florida",
       "game_id": "pick-4",
@@ -626,14 +626,14 @@
       "provider": "Florida",
       "game": "Pick 5",
       "edition": "Noche",
-      "date": "2026-12-26",
+      "date": "2026-12-27",
       "numbers": [
-        "03",
-        "03",
+        "07",
+        "04",
+        "05",
+        "00",
         "06",
-        "08",
-        "02",
-        "02"
+        "09"
       ],
       "provider_id": "florida",
       "game_id": "pick-5",
@@ -1567,11 +1567,11 @@
       "provider": "New York",
       "game": "Numbers",
       "edition": "Noche",
-      "date": "2026-12-26",
+      "date": "2026-12-27",
       "numbers": [
-        "00",
         "09",
-        "03"
+        "02",
+        "09"
       ],
       "provider_id": "new-york",
       "game_id": "numbers",
@@ -1599,13 +1599,13 @@
       "provider": "New York",
       "game": "Take 5",
       "edition": "Noche",
-      "date": "2026-12-26",
+      "date": "2026-12-27",
       "numbers": [
-        "03",
-        "36",
-        "13",
-        "30",
-        "24"
+        "39",
+        "23",
+        "31",
+        "09",
+        "05"
       ],
       "provider_id": "new-york",
       "game_id": "take-5",
@@ -1632,12 +1632,12 @@
       "provider": "New York",
       "game": "Win 4",
       "edition": "Noche",
-      "date": "2026-12-26",
+      "date": "2026-12-27",
       "numbers": [
-        "09",
-        "01",
-        "08",
-        "05"
+        "05",
+        "02",
+        "02",
+        "07"
       ],
       "provider_id": "new-york",
       "game_id": "win-4",
