@@ -1,6 +1,6 @@
 {
   "source": "https://loteriasdominicanas.com",
-  "last_updated": "2026-12-28T23:13:30.760434Z",
+  "last_updated": "2026-12-28T23:38:49.159677Z",
   "draws": [
     {
       "provider": "Americanas",
@@ -689,11 +689,11 @@
       "provider": "Haiti Bolet",
       "game": "Haiti Bolet 6:30 PM",
       "edition": null,
-      "date": "2026-12-27",
+      "date": "2026-12-28",
       "numbers": [
-        "39",
-        "59",
-        "14"
+        "54",
+        "87",
+        "71"
       ],
       "provider_id": "haiti-bolet",
       "game_id": "haiti-bolet-6-30-pm",
@@ -734,11 +734,11 @@
       "provider": "King Lottery",
       "game": "King Lottery",
       "edition": "Noche",
-      "date": "2026-12-27",
+      "date": "2026-12-28",
       "numbers": [
-        "13",
-        "44",
-        "97"
+        "10",
+        "39",
+        "84"
       ],
       "provider_id": "king-lottery",
       "game_id": "king-lottery",
@@ -765,12 +765,12 @@
       "provider": "King Lottery",
       "game": "Loto Pool",
       "edition": "Noche",
-      "date": "2026-12-27",
+      "date": "2026-12-28",
       "numbers": [
-        "28",
-        "26",
-        "03",
-        "21"
+        "67",
+        "91",
+        "66",
+        "59"
       ],
       "provider_id": "king-lottery",
       "game_id": "loto-pool",
@@ -796,11 +796,11 @@
       "provider": "King Lottery",
       "game": "Philipsburg",
       "edition": "Noche",
-      "date": "2026-12-27",
+      "date": "2026-12-28",
       "numbers": [
-        "2030",
-        "8071",
-        "7299"
+        "7538",
+        "7537",
+        "7890"
       ],
       "provider_id": "king-lottery",
       "game_id": "philipsburg",
@@ -826,11 +826,11 @@
       "provider": "King Lottery",
       "game": "Pick 3",
       "edition": "Noche",
-      "date": "2026-12-27",
+      "date": "2026-12-28",
       "numbers": [
-        "06",
+        "05",
         "01",
-        "03"
+        "00"
       ],
       "provider_id": "king-lottery",
       "game_id": "pick-3",
@@ -857,12 +857,12 @@
       "provider": "King Lottery",
       "game": "Pick 4",
       "edition": "Noche",
-      "date": "2026-12-27",
+      "date": "2026-12-28",
       "numbers": [
-        "04",
-        "04",
+        "03",
         "09",
-        "07"
+        "08",
+        "04"
       ],
       "provider_id": "king-lottery",
       "game_id": "pick-4",
