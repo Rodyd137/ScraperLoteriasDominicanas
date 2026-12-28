@@ -1,6 +1,6 @@
 {
   "source": "https://loteriasdominicanas.com",
-  "last_updated": "2026-12-28T03:48:23.759765Z",
+  "last_updated": "2026-12-28T12:32:06.982175Z",
   "draws": [
     {
       "provider": "Americanas",
@@ -21,11 +21,11 @@
       "provider": "Americanas",
       "game": "Georgia",
       "edition": "Noche",
-      "date": "2026-12-26",
+      "date": "2026-12-27",
       "numbers": [
-        "79",
-        "33",
-        "87"
+        "86",
+        "43",
+        "30"
       ],
       "provider_id": "americanas",
       "game_id": "georgia",
@@ -84,11 +84,11 @@
       "provider": "Americanas",
       "game": "New Jersey",
       "edition": "Noche",
-      "date": "2026-12-26",
+      "date": "2026-12-27",
       "numbers": [
-        "74",
-        "59",
-        "30"
+        "52",
+        "71",
+        "32"
       ],
       "provider_id": "americanas",
       "game_id": "new-jersey",
@@ -300,11 +300,11 @@
       "provider": "Anguila",
       "game": "Anguila 8:00  AM",
       "edition": null,
-      "date": "2026-12-27",
+      "date": "2026-12-28",
       "numbers": [
-        "20",
-        "53",
-        "23"
+        "01",
+        "46",
+        "01"
       ],
       "provider_id": "anguila",
       "game_id": "anguila-8-00-am",
@@ -441,13 +441,13 @@
       "provider": "Florida",
       "game": "Fantasy 5",
       "edition": "Noche",
-      "date": "2026-12-26",
+      "date": "2026-12-27",
       "numbers": [
+        "12",
         "25",
         "13",
         "22",
-        "02",
-        "08"
+        "31"
       ],
       "provider_id": "florida",
       "game_id": "fantasy-5",
@@ -1515,13 +1515,13 @@
       "provider": "New York",
       "game": "Millionaire For Life",
       "edition": null,
-      "date": "2026-12-26",
+      "date": "2026-12-27",
       "numbers": [
-        "03",
-        "17",
-        "23",
-        "37",
-        "56",
+        "06",
+        "09",
+        "18",
+        "24",
+        "57",
         "04"
       ],
       "provider_id": "new-york",
