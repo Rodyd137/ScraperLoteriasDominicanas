@@ -1,6 +1,6 @@
 {
   "source": "https://loteriasdominicanas.com",
-  "last_updated": "2026-12-29T00:00:22.963530Z",
+  "last_updated": "2026-12-29T01:39:21.248537Z",
   "draws": [
     {
       "provider": "Americanas",
@@ -36,11 +36,11 @@
       "provider": "Americanas",
       "game": "Georgia",
       "edition": "Tarde",
-      "date": "2026-12-27",
+      "date": "2026-12-28",
       "numbers": [
-        "00",
-        "34",
-        "99"
+        "37",
+        "50",
+        "55"
       ],
       "provider_id": "americanas",
       "game_id": "georgia",
@@ -315,11 +315,11 @@
       "provider": "Anguila",
       "game": "Anguila 8:00 PM",
       "edition": null,
-      "date": "2026-12-27",
+      "date": "2026-12-28",
       "numbers": [
-        "98",
-        "69",
-        "09"
+        "21",
+        "10",
+        "46"
       ],
       "provider_id": "anguila",
       "game_id": "anguila-8-00-pm",
@@ -345,11 +345,11 @@
       "provider": "Anguila",
       "game": "Anguila 9:00 PM",
       "edition": null,
-      "date": "2026-12-27",
+      "date": "2026-12-28",
       "numbers": [
-        "74",
-        "34",
-        "79"
+        "89",
+        "13",
+        "62"
       ],
       "provider_id": "anguila",
       "game_id": "anguila-9-00-pm",
@@ -408,12 +408,12 @@
       "provider": "Anguila",
       "game": "La Cuarteta 9:00 PM",
       "edition": null,
-      "date": "2026-12-27",
+      "date": "2026-12-28",
       "numbers": [
-        "08",
-        "91",
-        "27",
-        "28"
+        "54",
+        "98",
+        "70",
+        "44"
       ],
       "provider_id": "anguila",
       "game_id": "la-cuarteta-9-00-pm",
@@ -997,13 +997,13 @@
       "provider": "Leidsa",
       "game": "Loto Pool",
       "edition": null,
-      "date": "2026-12-27",
+      "date": "2026-12-28",
       "numbers": [
-        "19",
-        "28",
-        "21",
-        "27",
-        "15"
+        "09",
+        "12",
+        "01",
+        "15",
+        "03"
       ],
       "provider_id": "leidsa",
       "game_id": "loto-pool",
@@ -1014,11 +1014,11 @@
       "provider": "Leidsa",
       "game": "Pega 3 Más",
       "edition": null,
-      "date": "2026-12-27",
+      "date": "2026-12-28",
       "numbers": [
-        "33",
-        "12",
-        "49"
+        "09",
+        "39",
+        "31"
       ],
       "provider_id": "leidsa",
       "game_id": "pega-3-mas",
@@ -1029,11 +1029,11 @@
       "provider": "Leidsa",
       "game": "Quiniela",
       "edition": null,
-      "date": "2026-12-27",
+      "date": "2026-12-28",
       "numbers": [
-        "83",
-        "28",
-        "34"
+        "92",
+        "60",
+        "14"
       ],
       "provider_id": "leidsa",
       "game_id": "quiniela",
@@ -1044,28 +1044,28 @@
       "provider": "Leidsa",
       "game": "Super Kino TV",
       "edition": null,
-      "date": "2026-12-27",
+      "date": "2026-12-28",
       "numbers": [
-        "75",
-        "53",
-        "84",
-        "37",
-        "61",
-        "49",
-        "26",
+        "22",
+        "19",
+        "31",
         "54",
-        "01",
-        "38",
-        "52",
-        "17",
-        "13",
-        "69",
-        "07",
+        "11",
+        "53",
+        "34",
+        "40",
         "15",
-        "81",
+        "21",
+        "73",
+        "62",
+        "25",
+        "75",
+        "20",
+        "44",
         "50",
-        "79",
-        "83"
+        "78",
+        "39",
+        "51"
       ],
       "provider_id": "leidsa",
       "game_id": "super-kino-tv",
@@ -1076,10 +1076,10 @@
       "provider": "Leidsa",
       "game": "Súper Palé",
       "edition": null,
-      "date": "2026-12-27",
+      "date": "2026-12-28",
       "numbers": [
-        "83",
-        "66"
+        "92",
+        "10"
       ],
       "provider_id": "leidsa",
       "game_id": "super-pale",
@@ -1206,13 +1206,13 @@
       "provider": "Loteka",
       "game": "Mega Chances",
       "edition": null,
-      "date": "2026-12-27",
+      "date": "2026-12-28",
       "numbers": [
-        "52",
-        "34",
-        "40",
-        "07",
-        "18"
+        "37",
+        "64",
+        "92",
+        "67",
+        "61"
       ],
       "provider_id": "loteka",
       "game_id": "mega-chances",
@@ -1223,9 +1223,9 @@
       "provider": "Loteka",
       "game": "Mega Chances Repartidera",
       "edition": null,
-      "date": "2026-12-27",
+      "date": "2026-12-28",
       "numbers": [
-        "75"
+        "02"
       ],
       "provider_id": "loteka",
       "game_id": "mega-chances-repartidera",
@@ -1236,16 +1236,16 @@
       "provider": "Loteka",
       "game": "MegaLotto",
       "edition": null,
-      "date": "2026-12-24",
+      "date": "2026-12-28",
       "numbers": [
-        "07",
-        "18",
-        "16",
-        "08",
-        "20",
         "31",
+        "33",
+        "28",
+        "22",
         "03",
-        "07"
+        "34",
+        "04",
+        "02"
       ],
       "provider_id": "loteka",
       "game_id": "megalotto",
@@ -1271,10 +1271,10 @@
       "provider": "Loteka",
       "game": "Quiniela",
       "edition": "Noche",
-      "date": "2026-12-27",
+      "date": "2026-12-28",
       "numbers": [
-        "52",
-        "02",
+        "96",
+        "16",
         "40"
       ],
       "provider_id": "loteka",
@@ -1348,11 +1348,11 @@
       "provider": "Lotería Nacional",
       "game": "Lotería Nacional",
       "edition": null,
-      "date": "2026-12-27",
+      "date": "2026-12-28",
       "numbers": [
-        "66",
-        "35",
-        "73"
+        "10",
+        "87",
+        "11"
       ],
       "provider_id": "loteria-nacional",
       "game_id": "loteria-nacional",
@@ -1380,11 +1380,11 @@
       "provider": "Lotería Real",
       "game": "Lotería Real",
       "edition": "Noche",
-      "date": "2026-12-27",
+      "date": "2026-12-28",
       "numbers": [
-        "63",
-        "29",
-        "45"
+        "59",
+        "25",
+        "37"
       ],
       "provider_id": "loteria-real",
       "game_id": "loteria-real",
