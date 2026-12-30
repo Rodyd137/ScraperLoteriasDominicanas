@@ -1,6 +1,6 @@
 {
   "source": "https://loteriasdominicanas.com",
-  "last_updated": "2026-12-30T20:59:16.645071Z",
+  "last_updated": "2026-12-30T23:27:01.055696Z",
   "draws": [
     {
       "provider": "Americanas",
@@ -255,11 +255,11 @@
       "provider": "Anguila",
       "game": "Anguila 5:00 PM",
       "edition": null,
-      "date": "2026-12-29",
+      "date": "2026-12-30",
       "numbers": [
-        "37",
-        "07",
-        "43"
+        "55",
+        "68",
+        "25"
       ],
       "provider_id": "anguila",
       "game_id": "anguila-5-00-pm",
@@ -270,11 +270,11 @@
       "provider": "Anguila",
       "game": "Anguila 6:00 PM",
       "edition": null,
-      "date": "2026-12-29",
+      "date": "2026-12-30",
       "numbers": [
-        "11",
-        "99",
-        "61"
+        "93",
+        "02",
+        "70"
       ],
       "provider_id": "anguila",
       "game_id": "anguila-6-00-pm",
@@ -285,11 +285,11 @@
       "provider": "Anguila",
       "game": "Anguila 7:00 PM",
       "edition": null,
-      "date": "2026-12-29",
+      "date": "2026-12-30",
       "numbers": [
-        "20",
-        "38",
-        "01"
+        "76",
+        "90",
+        "46"
       ],
       "provider_id": "anguila",
       "game_id": "anguila-7-00-pm",
@@ -392,12 +392,12 @@
       "provider": "Anguila",
       "game": "La Cuarteta 6:00 PM",
       "edition": null,
-      "date": "2026-12-29",
+      "date": "2026-12-30",
       "numbers": [
-        "82",
-        "84",
-        "91",
-        "84"
+        "53",
+        "25",
+        "49",
+        "92"
       ],
       "provider_id": "anguila",
       "game_id": "la-cuarteta-6-00-pm",
@@ -674,11 +674,11 @@
       "provider": "Haiti Bolet",
       "game": "Haiti Bolet 5:30 PM",
       "edition": null,
-      "date": "2026-12-29",
+      "date": "2026-12-30",
       "numbers": [
-        "24",
-        "20",
-        "95"
+        "56",
+        "80",
+        "55"
       ],
       "provider_id": "haiti-bolet",
       "game_id": "haiti-bolet-5-30-pm",
@@ -886,9 +886,9 @@
       "provider": "La Primera",
       "game": "El Quinielón",
       "edition": "Noche",
-      "date": "2026-12-29",
+      "date": "2026-12-30",
       "numbers": [
-        "93"
+        "87"
       ],
       "provider_id": "la-primera",
       "game_id": "el-quinielon",
@@ -899,14 +899,14 @@
       "provider": "La Primera",
       "game": "Loto 5",
       "edition": null,
-      "date": "2026-12-29",
+      "date": "2026-12-30",
       "numbers": [
-        "25",
-        "14",
-        "07",
-        "24",
-        "23",
-        "01"
+        "28",
+        "13",
+        "11",
+        "21",
+        "08",
+        "10"
       ],
       "provider_id": "la-primera",
       "game_id": "loto-5",
@@ -932,11 +932,11 @@
       "provider": "La Primera",
       "game": "Quiniela",
       "edition": "Noche",
-      "date": "2026-12-29",
+      "date": "2026-12-30",
       "numbers": [
-        "79",
-        "87",
-        "36"
+        "08",
+        "41",
+        "93"
       ],
       "provider_id": "la-primera",
       "game_id": "quiniela",
@@ -962,11 +962,11 @@
       "provider": "La Suerte Dominicana",
       "game": "La Suerte",
       "edition": "Tarde",
-      "date": "2026-12-29",
+      "date": "2026-12-30",
       "numbers": [
-        "24",
-        "06",
-        "26"
+        "39",
+        "75",
+        "48"
       ],
       "provider_id": "la-suerte-dominicana",
       "game_id": "la-suerte",
