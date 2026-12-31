@@ -1,6 +1,6 @@
 {
   "source": "https://loteriasdominicanas.com",
-  "last_updated": "2026-12-31T03:25:31.967354Z",
+  "last_updated": "2026-12-31T04:12:57.683103Z",
   "draws": [
     {
       "provider": "Americanas",
@@ -84,11 +84,11 @@
       "provider": "Americanas",
       "game": "New Jersey",
       "edition": "Noche",
-      "date": "2026-12-29",
+      "date": "2026-12-30",
       "numbers": [
-        "41",
-        "07",
-        "24"
+        "40",
+        "98",
+        "60"
       ],
       "provider_id": "americanas",
       "game_id": "new-jersey",
@@ -99,14 +99,14 @@
       "provider": "Americanas",
       "game": "PowerBall",
       "edition": null,
-      "date": "2026-12-28",
+      "date": "2026-12-30",
       "numbers": [
-        "53",
-        "43",
-        "39",
-        "12",
-        "40",
-        "18"
+        "22",
+        "30",
+        "08",
+        "58",
+        "11",
+        "10"
       ],
       "provider_id": "americanas",
       "game_id": "powerball",
@@ -1552,11 +1552,11 @@
       "provider": "New York",
       "game": "Numbers",
       "edition": "Noche",
-      "date": "2026-12-29",
+      "date": "2026-12-30",
       "numbers": [
-        "06",
-        "01",
-        "09"
+        "04",
+        "00",
+        "06"
       ],
       "provider_id": "new-york",
       "game_id": "numbers",
@@ -1584,13 +1584,13 @@
       "provider": "New York",
       "game": "Take 5",
       "edition": "Noche",
-      "date": "2026-12-29",
+      "date": "2026-12-30",
       "numbers": [
-        "17",
+        "38",
         "36",
-        "32",
-        "10",
-        "03"
+        "22",
+        "20",
+        "08"
       ],
       "provider_id": "new-york",
       "game_id": "take-5",
@@ -1617,12 +1617,12 @@
       "provider": "New York",
       "game": "Win 4",
       "edition": "Noche",
-      "date": "2026-12-29",
+      "date": "2026-12-30",
       "numbers": [
-        "04",
-        "05",
-        "02",
-        "02"
+        "01",
+        "06",
+        "00",
+        "01"
       ],
       "provider_id": "new-york",
       "game_id": "win-4",
