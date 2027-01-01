@@ -1,16 +1,16 @@
 {
   "source": "https://loteriasdominicanas.com",
-  "last_updated": "2027-01-01T12:11:30.611993Z",
+  "last_updated": "2027-01-01T20:42:00.868839Z",
   "draws": [
     {
       "provider": "Americanas",
       "game": "Georgia",
       "edition": "Día",
-      "date": "2026-12-31",
+      "date": "2027-01-01",
       "numbers": [
-        "10",
-        "86",
-        "44"
+        "77",
+        "55",
+        "16"
       ],
       "provider_id": "americanas",
       "game_id": "georgia",
@@ -69,11 +69,11 @@
       "provider": "Americanas",
       "game": "New Jersey",
       "edition": "Día",
-      "date": "2026-12-31",
+      "date": "2027-01-01",
       "numbers": [
-        "81",
-        "25",
-        "71"
+        "30",
+        "76",
+        "18"
       ],
       "provider_id": "americanas",
       "game_id": "new-jersey",
@@ -424,13 +424,13 @@
       "provider": "Florida",
       "game": "Fantasy",
       "edition": "Día",
-      "date": "2026-12-31",
+      "date": "2027-01-01",
       "numbers": [
-        "13",
-        "28",
-        "29",
-        "35",
-        "04"
+        "14",
+        "15",
+        "16",
+        "03",
+        "29"
       ],
       "provider_id": "florida",
       "game_id": "fantasy",
@@ -512,10 +512,10 @@
       "provider": "Florida",
       "game": "Pick 2",
       "edition": "Día",
-      "date": "2026-12-31",
+      "date": "2027-01-01",
       "numbers": [
-        "03",
         "08",
+        "03",
         "01"
       ],
       "provider_id": "florida",
@@ -542,11 +542,11 @@
       "provider": "Florida",
       "game": "Pick 3",
       "edition": "Día",
-      "date": "2026-12-31",
+      "date": "2027-01-01",
       "numbers": [
-        "07",
-        "04",
-        "09",
+        "00",
+        "03",
+        "00",
         "01"
       ],
       "provider_id": "florida",
@@ -574,12 +574,12 @@
       "provider": "Florida",
       "game": "Pick 4",
       "edition": "Día",
-      "date": "2026-12-31",
+      "date": "2027-01-01",
       "numbers": [
-        "00",
-        "05",
-        "02",
-        "04",
+        "03",
+        "08",
+        "08",
+        "06",
         "01"
       ],
       "provider_id": "florida",
@@ -608,12 +608,12 @@
       "provider": "Florida",
       "game": "Pick 5",
       "edition": "Día",
-      "date": "2026-12-31",
+      "date": "2027-01-01",
       "numbers": [
+        "05",
+        "03",
+        "06",
         "00",
-        "01",
-        "05",
-        "05",
         "06",
         "01"
       ],
@@ -873,9 +873,9 @@
       "provider": "La Primera",
       "game": "El Quinielón",
       "edition": "Día",
-      "date": "2026-12-31",
+      "date": "2027-01-01",
       "numbers": [
-        "66"
+        "95"
       ],
       "provider_id": "la-primera",
       "game_id": "el-quinielon",
@@ -917,11 +917,11 @@
       "provider": "La Primera",
       "game": "Quiniela",
       "edition": "Medio Día",
-      "date": "2026-12-31",
+      "date": "2027-01-01",
       "numbers": [
-        "74",
-        "57",
-        "61"
+        "15",
+        "33",
+        "44"
       ],
       "provider_id": "la-primera",
       "game_id": "quiniela",
@@ -1090,12 +1090,12 @@
       "provider": "LoteDom",
       "game": "Agarra 4",
       "edition": null,
-      "date": "2026-12-31",
+      "date": "2027-01-01",
       "numbers": [
-        "44",
-        "80",
-        "86",
-        "98"
+        "55",
+        "84",
+        "48",
+        "62"
       ],
       "provider_id": "lotedom",
       "game_id": "agarra-4",
@@ -1135,9 +1135,9 @@
       "provider": "LoteDom",
       "game": "El Quemaito Mayor",
       "edition": null,
-      "date": "2026-12-31",
+      "date": "2027-01-01",
       "numbers": [
-        "98"
+        "62"
       ],
       "provider_id": "lotedom",
       "game_id": "el-quemaito-mayor",
@@ -1163,11 +1163,11 @@
       "provider": "LoteDom",
       "game": "Quiniela",
       "edition": null,
-      "date": "2026-12-31",
+      "date": "2027-01-01",
       "numbers": [
-        "44",
-        "80",
-        "86"
+        "55",
+        "84",
+        "48"
       ],
       "provider_id": "lotedom",
       "game_id": "quiniela",
@@ -1178,10 +1178,10 @@
       "provider": "LoteDom",
       "game": "Súper Palé",
       "edition": null,
-      "date": "2026-12-31",
+      "date": "2027-01-01",
       "numbers": [
-        "44",
-        "98"
+        "55",
+        "62"
       ],
       "provider_id": "lotedom",
       "game_id": "super-pale",
@@ -1380,12 +1380,12 @@
       "provider": "Lotería Real",
       "game": "Loto Pool",
       "edition": null,
-      "date": "2026-12-31",
+      "date": "2027-01-01",
       "numbers": [
-        "83",
-        "98",
-        "91",
-        "13"
+        "17",
+        "42",
+        "10",
+        "34"
       ],
       "provider_id": "loteria-real",
       "game_id": "loto-pool",
@@ -1430,11 +1430,11 @@
       "provider": "Lotería Real",
       "game": "Nueva Yol Real",
       "edition": null,
-      "date": "2026-12-31",
+      "date": "2027-01-01",
       "numbers": [
-        "18",
-        "91",
-        "31"
+        "82",
+        "79",
+        "67"
       ],
       "provider_id": "loteria-real",
       "game_id": "nueva-yol-real",
@@ -1445,11 +1445,11 @@
       "provider": "Lotería Real",
       "game": "Quiniela",
       "edition": null,
-      "date": "2026-12-31",
+      "date": "2027-01-01",
       "numbers": [
-        "81",
-        "29",
-        "31"
+        "07",
+        "54",
+        "75"
       ],
       "provider_id": "loteria-real",
       "game_id": "quiniela",
@@ -1487,9 +1487,9 @@
       "provider": "Lotería Real",
       "game": "Tu Fecha Real",
       "edition": null,
-      "date": "2026-12-31",
+      "date": "2027-01-01",
       "numbers": [
-        "17"
+        "18"
       ],
       "provider_id": "loteria-real",
       "game_id": "tu-fecha-real",
@@ -1537,11 +1537,11 @@
       "provider": "New York",
       "game": "Numbers",
       "edition": "Día",
-      "date": "2026-12-31",
+      "date": "2027-01-01",
       "numbers": [
+        "04",
         "08",
-        "07",
-        "07"
+        "03"
       ],
       "provider_id": "new-york",
       "game_id": "numbers",
@@ -1567,13 +1567,13 @@
       "provider": "New York",
       "game": "Take 5",
       "edition": "Día",
-      "date": "2026-12-31",
+      "date": "2027-01-01",
       "numbers": [
-        "06",
-        "17",
-        "01",
-        "23",
-        "33"
+        "11",
+        "19",
+        "32",
+        "07",
+        "37"
       ],
       "provider_id": "new-york",
       "game_id": "take-5",
@@ -1601,12 +1601,12 @@
       "provider": "New York",
       "game": "Win 4",
       "edition": "Día",
-      "date": "2026-12-31",
+      "date": "2027-01-01",
       "numbers": [
-        "07",
+        "03",
         "04",
-        "07",
-        "05"
+        "05",
+        "00"
       ],
       "provider_id": "new-york",
       "game_id": "win-4",
