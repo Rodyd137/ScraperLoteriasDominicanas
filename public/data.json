@@ -1,6 +1,6 @@
 {
   "source": "https://loteriasdominicanas.com",
-  "last_updated": "2027-01-02T03:05:27.938959Z",
+  "last_updated": "2027-01-02T03:58:16.791805Z",
   "draws": [
     {
       "provider": "Americanas",
@@ -1552,11 +1552,11 @@
       "provider": "New York",
       "game": "Numbers",
       "edition": "Noche",
-      "date": "2026-12-31",
+      "date": "2027-01-01",
       "numbers": [
-        "06",
         "07",
-        "03"
+        "04",
+        "01"
       ],
       "provider_id": "new-york",
       "game_id": "numbers",
@@ -1584,13 +1584,13 @@
       "provider": "New York",
       "game": "Take 5",
       "edition": "Noche",
-      "date": "2026-12-31",
+      "date": "2027-01-01",
       "numbers": [
-        "32",
-        "22",
-        "37",
-        "13",
-        "20"
+        "21",
+        "24",
+        "23",
+        "25",
+        "09"
       ],
       "provider_id": "new-york",
       "game_id": "take-5",
@@ -1617,12 +1617,12 @@
       "provider": "New York",
       "game": "Win 4",
       "edition": "Noche",
-      "date": "2026-12-31",
+      "date": "2027-01-01",
       "numbers": [
+        "07",
+        "08",
         "01",
-        "04",
-        "09",
-        "08"
+        "01"
       ],
       "provider_id": "new-york",
       "game_id": "win-4",
